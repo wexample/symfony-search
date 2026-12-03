@@ -8,6 +8,8 @@ import { floatingPlace } from "@wexample/symfony-design-system/js/Helper/Floatin
 import { stringToKebab } from '@wexample/js-helpers/Helper/String';
 import SearchResult from "./search-result.vue";
 import Spinner from "@wexample/symfony-design-system/components/spinner/spinner.vue";
+import { agentNamed } from '@wexample/symfony-design-system/js/Helper/AgentNamedHelper';
+import AgentNavigation from '@wexample/symfony-loader/js/Class/AgentNavigation';
 
 const translated = buildTranslatedBindings({
   resolvedPlaceholder: [
@@ -359,6 +361,56 @@ export default {
       this.termsAtFocus = '';
       this.results = [];
       this.close();
+    },
+
+    // --- To an agent (`search-box.ai.yml`): a question asked, its answers
+    // read by their titles, one followed — its page — or taken, where
+    // picking is the point (`linkResults` off: a picker), as a click on its
+    // row does.
+
+    agentRead(result, name) {
+      const value = typeof result?.getDataValue === 'function' ? result.getDataValue(name) : result?.[name];
+
+      return typeof value === 'string' ? value : '';
+    },
+
+    agentResultOf(result) {
+      const subtitle = this.agentRead(result, 'subtitle');
+      const type = this.resultType(result);
+
+      return { result: this.agentRead(result, 'title'), ...(subtitle ? { subtitle } : {}), ...(type ? { type } : {}) };
+    },
+
+    getAgentLabel() {
+      return this.resolvedPlaceholder || this.context || undefined;
+    },
+
+    getAgentState() {
+      return { query: this.terms, ...(this.results.length ? { results: this.results.length } : {}) };
+    },
+
+    getAgentActions() {
+      return {
+        search: async ({ query }) => {
+          this.terms = String(query ?? '');
+          await this.search();
+
+          return { results: this.results.map(this.agentResultOf) };
+        },
+        open: async ({ result }) => {
+          const found = agentNamed(this.results, result, 'result', (candidate) => this.agentRead(candidate, 'title'), (candidate) => String(candidate?.id ?? ''));
+          const url = this.linkResults ? this.agentRead(found, 'url') : '';
+          const title = this.agentRead(found, 'title');
+
+          if (url) {
+            return new AgentNavigation(url, { opened: title });
+          }
+
+          this.onSelect({ result: found });
+
+          return { selected: title };
+        }
+      };
     },
 
     // --- Where the dropdown stands.
