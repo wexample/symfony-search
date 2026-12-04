@@ -1,6 +1,7 @@
 # What an agent is told about a search field; search-box.vue runs the
 # actions. In english, never translated: see AgentContractService.
 type: search
+scope: [navigation]
 description: "A field searching what the application holds — projects, scenarios, sessions… —: a question asked, its answers listed by their titles; one opened, or taken where the field picks rather than leads."
 actions:
   search:
@@ -13,6 +14,7 @@ actions:
     annotations:
       readOnlyHint: true
   open:
+    intent: view
     description: "Opens an answer of the last search, as a click on its row: its page — the page is replaced, the answer comes from the page reached —, or, where the field picks, the answer taken (`selected`)."
     input_schema:
       properties:
