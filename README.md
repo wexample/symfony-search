@@ -1,6 +1,6 @@
 # symfony-search
 
-Version: 10.0.5
+Version: 10.0.6
 
 Cross-cutting search for Symfony: entities, pages, and anything else worth finding
 
