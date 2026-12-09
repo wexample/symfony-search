@@ -397,7 +397,7 @@ export default {
 
           return { results: this.results.map(this.agentResultOf) };
         },
-        open: async ({ result }) => {
+        go: async ({ result }) => {
           const found = agentNamed(this.results, result, 'result', (candidate) => this.agentRead(candidate, 'title'), (candidate) => String(candidate?.id ?? ''));
           const url = this.linkResults ? this.agentRead(found, 'url') : '';
           const title = this.agentRead(found, 'title');

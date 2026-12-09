@@ -13,7 +13,7 @@ actions:
       required: [query]
     annotations:
       readOnlyHint: true
-  open:
+  go:
     intent: view
     description: "Opens an answer of the last search, as a click on its row: its page — the page is replaced, the answer comes from the page reached —, or, where the field picks, the answer taken (`selected`)."
     input_schema:
