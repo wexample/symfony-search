@@ -22,3 +22,6 @@ actions:
           type: string
           description: "The answer, by its title as `search` gave it."
       required: [result]
+    errors:
+      unknown_result: "`unknown_result`: the last search gave no answer of that title — `results` gives the titles it gave; another question is asked with `search`."
+      result_name_shared: "`result_name_shared`: several answers bear that title — `ids` gives theirs; an id names one alone."
