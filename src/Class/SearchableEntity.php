@@ -5,6 +5,7 @@ namespace Wexample\SymfonySearch\Class;
 use Wexample\Helpers\Helper\ClassHelper;
 use Wexample\SymfonySearch\Attribute\AbstractSearchField;
 use Wexample\SymfonySearch\Attribute\Searchable;
+use Wexample\SymfonySearch\Enum\SearchContext;
 
 /**
  * One entity class, what its attribute said about it, and the fields its
@@ -16,6 +17,12 @@ use Wexample\SymfonySearch\Attribute\Searchable;
  */
 final readonly class SearchableEntity
 {
+    /** The searches across everything, where an entity naming no context is found. */
+    private const array SHARED_CONTEXTS = [
+        SearchContext::DEFAULT->value,
+        SearchContext::HEADER->value,
+    ];
+
     public function __construct(
         /** @var class-string */
         public string $className,
@@ -67,9 +74,19 @@ final readonly class SearchableEntity
         return $this->searchable->role;
     }
 
+    /**
+     * An entity naming no context is found by the searches across everything —
+     * `default`, `header` — and by them only: a context of its own, a form
+     * field's or a picker's, is answered by the kinds that declare it, else
+     * every entity declaring nothing would answer it too and no field could
+     * ever have a context to itself.
+     */
     public function isInContext(string $context): bool
     {
-        return [] === $this->searchable->contexts
-            || in_array($context, $this->searchable->contexts, true);
+        if ([] === $this->searchable->contexts) {
+            return in_array($context, self::SHARED_CONTEXTS, true);
+        }
+
+        return in_array($context, $this->searchable->contexts, true);
     }
 }

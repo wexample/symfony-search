@@ -235,7 +235,11 @@ class EntitySearchInputType extends AbstractType
     ): void {
         parent::buildView($view, $form, $options);
 
-        $this->assertContextOf($form, $this->resolveTarget($form, $options), $options[self::OPTION_SEARCH_CONTEXT]);
+        // A field without its box searches nothing: no context to answer for.
+        if ($options[self::OPTION_SEARCH]) {
+            $this->assertContextOf($form, $this->resolveTarget($form, $options), $options[self::OPTION_SEARCH_CONTEXT]);
+        }
+
         $view->vars[self::OPTION_SEARCH_CONTEXT] = $options[self::OPTION_SEARCH_CONTEXT];
         $view->vars[self::OPTION_MULTIPLE] = $options[self::OPTION_MULTIPLE];
         $view->vars[self::OPTION_MAX_VALUES] = $options[self::OPTION_MAX_VALUES];
