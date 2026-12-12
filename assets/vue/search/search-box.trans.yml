@@ -5,33 +5,33 @@ en:
 
 ar:
   placeholder: ابحث...
-  empty: 'لا شيء موجود.'
+  empty: 'لا توجد نتائج.'
   pending: 'جارٍ البحث...'
 
 bn:
   placeholder: 'অনুসন্ধান করুন...'
-  empty: 'কিছুই পাওয়া যায়নি।'
-  pending: 'অনুসন্ধান করা হচ্ছে...'
+  empty: 'কোনও ফলাফল নেই।'
+  pending: 'অনুসন্ধান চলছে...'
 
 de:
-  placeholder: Suche...
-  empty: 'Nichts gefunden.'
-  pending: Suche...
+  placeholder: Suchen...
+  empty: 'Keine Ergebnisse.'
+  pending: 'Suche läuft...'
 
 es:
   placeholder: Buscar...
-  empty: 'Nada encontrado.'
+  empty: 'Sin resultados.'
   pending: Buscando...
 
 fa:
   placeholder: جستجو...
-  empty: 'هیچ چیزی پیدا نشد.'
+  empty: 'هیچ نتیجه‌ای یافت نشد.'
   pending: 'در حال جستجو...'
 
 fi:
   placeholder: Etsi...
-  empty: 'Ei löytynyt mitään.'
-  pending: Etsitään...
+  empty: 'Ei tuloksia.'
+  pending: 'Haku käynnissä...'
 
 fr:
   placeholder: Rechercher...
@@ -40,75 +40,75 @@ fr:
 
 he:
   placeholder: חפש...
-  empty: 'לא נמצא דבר.'
+  empty: 'אין תוצאות.'
   pending: מחפש...
 
 hi:
   placeholder: खोजें...
-  empty: 'कुछ नहीं मिला।'
-  pending: 'खोज रहा है...'
+  empty: 'कोई परिणाम नहीं।'
+  pending: 'खोज चल रही है...'
 
 id:
   placeholder: Cari...
-  empty: 'Tidak ada yang ditemukan.'
+  empty: 'Tidak ada hasil.'
   pending: 'Sedang mencari...'
 
 it:
   placeholder: Cerca...
-  empty: 'Niente trovato.'
+  empty: 'Nessun risultato.'
   pending: 'Ricerca in corso...'
 
 ja:
   placeholder: 検索...
-  empty: 見つかりませんでした。
+  empty: 結果はありません。
   pending: 検索中...
 
 ko:
-  placeholder: 검색...
-  empty: '찾을 수 없습니다.'
+  placeholder: '검색 중...'
+  empty: '결과가 없습니다.'
   pending: '검색 중...'
 
 nl:
   placeholder: Zoeken...
-  empty: 'Niets gevonden.'
-  pending: 'Aan het zoeken...'
+  empty: 'Geen resultaat.'
+  pending: 'Zoeken bezig...'
 
 pl:
   placeholder: Szukaj...
-  empty: 'Nic nie znaleziono.'
-  pending: Szukam...
+  empty: 'Brak wyników.'
+  pending: 'Wyszukiwanie w toku...'
 
 pt_BR:
   placeholder: Pesquisar...
-  empty: 'Nada encontrado.'
-  pending: Buscando...
+  empty: 'Nenhum resultado.'
+  pending: Pesquisando...
 
 ru:
   placeholder: Поиск...
-  empty: 'Ничего не найдено.'
-  pending: Поиск...
+  empty: 'Нет результатов.'
+  pending: 'Поиск в процессе...'
 
 th:
   placeholder: ค้นหา...
-  empty: ไม่พบข้อมูล.
+  empty: ไม่พบผลลัพธ์ใดๆ.
   pending: กำลังค้นหา...
 
 tr:
   placeholder: Ara...
-  empty: 'Hiçbir şey bulunamadı.'
-  pending: Aranıyor...
+  empty: 'Sonuç yok.'
+  pending: 'Araştırma devam ediyor...'
 
 ur:
   placeholder: 'تلاش کریں...'
-  empty: 'کچھ نہیں ملا۔'
+  empty: 'کوئی نتیجہ نہیں.'
   pending: 'تلاش جاری ہے...'
 
 vi:
   placeholder: 'Tìm kiếm...'
-  empty: 'Không tìm thấy gì.'
+  empty: 'Không có kết quả.'
   pending: 'Đang tìm kiếm...'
 
 zh:
-  placeholder: 搜索...
-  empty: 未找到任何内容。
-  pending: 搜索中...
+  placeholder: 搜索中...
+  empty: 没有结果。
+  pending: 正在搜索...

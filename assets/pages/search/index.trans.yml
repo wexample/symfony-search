@@ -56,143 +56,142 @@ en:
 
 ar:
   page_title: بحث
-  document_title: 'بحث واحد عبر الصفحات والسجلات'
+  document_title: 'بحث عبر الصفحات والسجلات'
   page_description: 'حقل بحث واحد لكل أنواع النتائج — صفحات من الموجّه وسجلات من الكيانات — ويُسجَّل كل مزوّد بتنفيذ واجهة واحدة.'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: جربه
+    title: جرب
     body: |
-      حقل واحد، كل نوع من النتائج. أسماء الصفحات تأتي من الموجه ولا تحتاج إلى إعلان؛ السجلات تأتي من الكيانات التي تحمل السمة أدناه. كل نتيجة تحمل وجهتها، لذا لا يتعين على الشريط اتخاذ قرار بشأن ما يعنيه النقر.
+      حقل واحد، جميع أنواع النتائج. الصفحات تأتي من الموجه ولا تُعلن في أي مكان؛ السجلات تأتي من الكيانات التي تحمل السمة أدناه. كل نتيجة تحمل وجهتها، لذا لا يتعين على الشريط اتخاذ قرار بشأن ما يعنيه نقرة.
   providers:
-    title: المزودون
+    title: مزودون
     body: |
-      المزود هو عائلة واحدة من الأشياء القابلة للاكتشاف. تنفيذ الواجهة هو التسجيل الكامل - التكوين التلقائي يحدد ذلك، لذا فإن المزود المكتوب في تطبيق ينضم إلى البحث بوجوده. هؤلاء هم الذين يجيبون هنا، بالاسم الذي تقتصر عليه الاستعلام.
+      المزود هو عائلة من الأشياء القابلة للاكتشاف. يكفي تنفيذ الواجهة لتسجيله - التكوين الذاتي يضع علامة عليه، لذا المزود المكتوب في تطبيق ينضم إلى البحث بوجوده. إليك الذين يستجيبون هنا، تحت الاسم الذي يمكن أن يتم تقييد الطلب به.
   entities:
-    title: 'الكيانات القابلة للبحث'
+    title: 'كيانات قابلة للبحث'
     body: |
-      الفئة تقول إن الكيان قابل للاكتشاف؛ خصائصه تشير إلى ما، كل منها بنوعه - العنوان يُقرأ، المبلغ هو رقم، العنوان كامل أو لا شيء - والنوع يحدد كل من SQL والنقاط. ستة من سبع وظائف تسجيل الدرجات في التراث كانت تلك القائمة متخفية. السابع كان منطقيًا، وتلك تسمي فئة تسجيل الدرجات؛ الكيان الذي تعتمد إجابته على من يسأل يضيف provider: true ويحصل على مزود خاص به.
-    empty: 'لا كيان يعلن عن السمة في هذا التطبيق حتى الآن - لا تزال نتائج الصفحات تعمل.'
-    fields: الحقول
-    scoring: 'تم تسجيله بواسطة'
-    contexts: السياقات
-    own_provider: 'يتم تقديمه بواسطة مزود خاص به.'
+      الفئة تقول إن الكيان قابل للبحث؛ خصائصه تحدد ما هو، كل منها بطبيعته - العنوان يُقرأ، المبلغ هو رقم، العنوان هو كامل أو لا شيء - والطبيعة تقرر SQL كما النقاط. ست من سبع وظائف تقييم من النظام القديم كانت هذه القائمة المتنكرة. السابعة كانت تتحدث، وتلك تسمى فئة تقييم؛ الكيان الذي تعتمد إجابته على من يسأل يضيف provider: true ويحصل على مزوده الخاص.
+    empty: 'لا توجد كيانات تحمل السمة بعد في هذا التطبيق - نتائج الصفحات تعمل على أي حال.'
+    fields: حقول
+    scoring: 'مقياس بواسطة'
+    contexts: سياقات
+    own_provider: 'مقدم من مزود مخصص.'
   api:
     title: 'واجهة برمجة التطبيقات'
     body: |
-      النتيجة هي كيان، لذا فإن نقطة النهاية الخاصة بها هي مجموعة ذلك الكيان ولا شيء آخر. مستودع TypeScript الناتج عن نفس فئة PHP يناديها دون أن يُقال له أين هي - وهو ما يستخدمه الحقل أعلاه.
+      النتيجة هي كيان، لذا نقطة النهاية الخاصة بها هي مجموعة هذا الكيان ولا شيء آخر. مستودع TypeScript الناتج من نفس فئة PHP يسميه دون أن يُقال له أين هو - هذا ما يستخدمه الحقل أعلاه.
     query: 'معلمات الاستعلام'
-    query_search: 'ما الذي يتم البحث عنه. الاستعلام الفارغ لا يجيب على شيء بدلاً من كل شيء.'
-    query_context: 'من أين يتم إجراء البحث، مما يحدد ما يمكن أن يجيب عليه. السياقات المشحونة :'
+    query_search: 'ما نبحث عنه. استعلام فارغ لا يرد شيئًا، وليس كل شيء.'
+    query_context: 'من أين يتم البحث، ما يقرر ما يمكن أن يرد عليه. السياقات الموردة:'
     query_length: 'عدد النتائج. في حالة الغياب، يحدد تكوين الحزمة.'
   translations:
-    title: الترجمات
-    body: |
-      يقرأ الشريط تسمياته الخاصة من الوجوه الأربعة للمكون، لذا فإن عنصر النائب لا يُكتب أبدًا في العلامات. من ناحية أخرى، تأتي عناوين النتائج من السجل نفسه أو من اسم المسار - ترجمة تلك لم يتم توصيلها بعد، وتظهر الصفحة حاليًا اسم مسارها بشكل إنساني.
+    title: ترجمات
+    body: 'يقرأ الشريط تسميات في الوجوه الأربعة للمكون، لذلك لا يُكتب أي عنصر نائب في الشيفرة. عناوين النتائج، تأتي من السجل أو اسم المسار - ترجمتها لم تُوصَّل بعد، وصفحة تعرض اليوم اسم المسار المُنسَس.'
 
 bn:
   page_title: অনুসন্ধান
-  document_title: 'একটি অনুসন্ধান পৃষ্ঠাগুলি এবং রেকর্ডগুলির মধ্যে'
+  document_title: 'পৃষ্ঠাগুলোর এবং রেকর্ডের মধ্যে অনুসন্ধান'
   page_description: 'সব ধরনের ফলাফলের জন্য একটি সার্চ ফিল্ড — রাউটার থেকে পেজ, এনটিটি থেকে রেকর্ড — প্রতিটি প্রোভাইডার একটি ইন্টারফেস বাস্তবায়ন করে নিবন্ধিত।'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: 'এটি চেষ্টা করুন'
+    title: 'চেষ্টা করুন'
     body: |
-      একটি ক্ষেত্র, সকল ধরনের ফলাফল। পৃষ্ঠার নাম রাউটার থেকে আসে এবং এর জন্য কোন ঘোষণা প্রয়োজন নেই; রেকর্ডগুলি নীচের বৈশিষ্ট্য বহনকারী সত্তাগুলির থেকে আসে। প্রতিটি ফলাফল নির্দেশ করে এটি কোথায় যাবে, তাই বারের কাছে ক্লিকের অর্থ সম্পর্কে কিছু সিদ্ধান্ত নিতে হয় না।
+      একটি ক্ষেত্র, সব ধরনের ফলাফল। পৃষ্ঠাগুলি রাউটারের মাধ্যমে আসে এবং কোথাও ঘোষণা করা হয় না; রেকর্ডগুলি সেই সত্তাগুলির থেকে আসে যেগুলির নীচের বৈশিষ্ট্য রয়েছে। প্রতিটি ফলাফলে তার গন্তব্য থাকে, তাই বারটি ক্লিকের অর্থ কী তা নির্ধারণ করার জন্য কিছুই নেই।
   providers:
-    title: প্রদানকারী
+    title: প্রদানকারীরা
     body: |
-      একটি প্রদানকারী হল খোঁজার জন্য উক্ত জিনিসের একটি পরিবার। ইন্টারফেসটি বাস্তবায়ন করা হল পুরো নিবন্ধন — স্বয়ংক্রিয় কনফিগারেশন এটি চিহ্নিত করে, তাই একটি অ্যাপ্লিকেশনে লেখা একটি প্রদানকারী বিদ্যমান থেকে অনুসন্ধানে যোগ দেয়। এখানে উত্তর দেওয়া হয়, একটি প্রশ্ন নামের মাধ্যমে এটি সীমাবদ্ধ।
+      একটি প্রদানকারী হল খুঁজে পাওয়া জিনিসগুলির একটি পরিবার। ইন্টারফেস বাস্তবায়ন করা এটিকে নিবন্ধিত করতে যথেষ্ট — স্বয়ংক্রিয় কনফিগারেশন এটি ট্যাগ করে, তাই একটি অ্যাপ্লিকেশনে লেখা একটি প্রদানকারী বিদ্যমান থাকার মাধ্যমে অনুসন্ধানে যোগ হয়। এখানে তারা রয়েছে, সেই নামের অধীনে যার মাধ্যমে একটি অনুরোধ সীমাবদ্ধ করা যেতে পারে।
   entities:
     title: 'অনুসন্ধানযোগ্য সত্তা'
     body: |
-      শ্রেণী বলে একটি সত্তা খুঁজে পাওয়া যায়; এর বৈশিষ্ট্যগুলি বলে এটি কী, প্রতিটি এর প্রকার অনুযায়ী — একটি শিরোনাম পড়া হয়, একটি পরিমাণ একটি সংখ্যা, একটি ঠিকানা পুরো বা কিছু নয় — এবং প্রকার উভয় SQL এবং পয়েন্ট নির্ধারণ করে। ঐতিহ্যের সাতটি স্কোরিং ফাংশনের ছয়টি সেই তালিকা গোপনে ছিল। সপ্তমটি যুক্তি দিয়েছে, এবং সেটি একটি স্কোরিং শ্রেণী নামকরণ করে; যে সত্তার উত্তর নির্ভর করে কে জিজ্ঞাসা করছে, সে প্রদানকারী: সত্য যুক্ত করে এবং তার নিজস্ব একটি প্রদানকারী পায়।
-    empty: 'এই অ্যাপ্লিকেশনে এখনও কোন সত্তা এই বৈশিষ্ট্য ঘোষণা করেনি — পৃষ্ঠার ফলাফল এখনও কাজ করে।'
-    fields: ক্ষেত্রগুলি
+      ক্লাসটি বলে একটি সত্তা অনুসন্ধানযোগ্য; এর বৈশিষ্ট্যগুলি বলে কি, প্রতিটি এর প্রকার সহ — একটি শিরোনাম পড়া হয়, একটি পরিমাণ একটি সংখ্যা, একটি ঠিকানা সম্পূর্ণ বা কিছুই — এবং প্রকার SQL হিসেবে পয়েন্টগুলি নির্ধারণ করে। লিগ্যাসির সাতটি স্কোরিং ফাংশনের মধ্যে ছয়টি এই তালিকা ছদ্মবেশী ছিল। সপ্তমটি যুক্তি প্রদান করেছিল, এবং সেটি একটি স্কোরিং ক্লাসের নাম দেয়; সত্তাটি যার উত্তর কার উপর নির্ভর করে প্রদানকারী: true যোগ করে এবং তার নিজস্ব প্রদানকারী পায়।
+    empty: 'এই অ্যাপ্লিকেশনে এখনও কোন সত্তা এই বৈশিষ্ট্য বহন করে না — পৃষ্ঠার ফলাফলগুলো তাও কাজ করে।'
+    fields: ক্ষেত্র
     scoring: 'স্কোর করা হয়েছে'
     contexts: প্রেক্ষাপট
-    own_provider: 'এর নিজস্ব প্রদানকারীর দ্বারা পরিবেশন করা হয়েছে।'
+    own_provider: 'একটি নিবেদিত প্রদানকারী দ্বারা পরিবেশন করা।'
   api:
     title: এপিআই
     body: |
-      একটি ফলাফল একটি সত্তা, তাই এর এন্ডপয়েন্ট হল সেই সত্তার সংগ্রহ এবং আর কিছু নয়। একই PHP শ্রেণী থেকে তৈরি TypeScript রিপোজিটরি এটি কোথায় তা বলা ছাড়াই কল করে — যা উপরের ক্ষেত্রটি ব্যবহার করে।
-    query: 'প্রশ্নের প্যারামিটার'
-    query_search: 'কী খুঁজে বের করা হচ্ছে। একটি খালি প্রশ্ন কিছু উত্তর দেয় না বরং সবকিছু।'
-    query_context: 'অনুসন্ধান কোথা থেকে করা হচ্ছে, যা এটি কি উত্তর দিতে পারে সেটি নির্ধারণ করে। প্রেরিত প্রেক্ষাপট:'
-    query_length: 'কতগুলো ফলাফল। অনুপস্থিত হলে, বান্ডল কনফিগারেশন নির্ধারণ করে।'
+      একটি ফলাফল একটি সত্তা, তাই এর এন্ডপয়েন্ট হল সেই সত্তার সংগ্রহ এবং কিছুই নয়। একই PHP ক্লাস থেকে তৈরি TypeScript রিপোজিটরিটি এটি কোথায় তা জানার প্রয়োজন ছাড়া ডেকে আনে — এটি উপরের ক্ষেত্রটি ব্যবহার করে।
+    query: 'অনুরোধের প্যারামিটার'
+    query_search: 'আমরা যা খুঁজছি। একটি খালি অনুরোধ কিছুই প্রদান করে না, এবং সবকিছু নয়।'
+    query_context: 'কোথা থেকে অনুসন্ধান করা হচ্ছে, যা এটি কী উত্তর দিতে পারে তা নির্ধারণ করে। প্রদত্ত প্রেক্ষাপট:'
+    query_length: 'ফলাফলের সংখ্যা। অনুপস্থিত থাকলে, বান্ডলের কনফিগারেশন সিদ্ধান্ত নেয়।'
   translations:
     title: অনুবাদ
     body: |
-      বারটি উপাদানের চারটি দিক থেকে তার নিজস্ব লেবেল পড়ে, তাই একটি প্লেসহোল্ডার কখনও মার্কআপে লেখা হয় না। ফলাফলের শিরোনাম, অন্যদিকে, রেকর্ডের নিজস্ব বা রুটের নাম থেকে আসে — সেগুলোর অনুবাদ এখনও সংযুক্ত হয়নি, এবং একটি পৃষ্ঠা বর্তমানে তার রুটের নাম মানবায়িতভাবে প্রদর্শন করে।
+      বারটি তার লেবেলগুলো উপাদানের চারটি দিক থেকে পড়ে, তাই কোন প্লেসহোল্ডার মার্কআপে লেখা হয় না। ফলাফলের শিরোনামগুলো, তারা রেকর্ড অথবা রাউটের নাম থেকে আসে — এগুলো অনুবাদ করা এখনও সংযোগ করা হয়নি, এবং একটি পৃষ্ঠা আজ তার মানবিক রাউটের নাম প্রদর্শন করে।
 
 de:
   page_title: Suche
-  document_title: 'Eine Suche über Seiten und Datensätze'
+  document_title: 'Eine Suche durch die Seiten und Aufzeichnungen'
   page_description: 'Ein Suchfeld für jede Art von Ergebnis — Seiten aus dem Router, Datensätze aus den Entitäten — jeder Anbieter registriert durch die Implementierung einer Schnittstelle.'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: Ausprobieren
+    title: Versuchen
     body: |
-      Ein Feld, jede Art von Ergebnis. Seitennamen stammen vom Router und benötigen keine Deklaration; Datensätze kommen von den Entitäten, die das untenstehende Attribut tragen. Jedes Ergebnis zeigt, wohin es führt, sodass die Leiste nichts über die Bedeutung eines Klicks entscheiden muss.
+      Ein einziges Feld, alle Arten von Ergebnissen. Die Seiten kommen vom Router und sind nirgendwo deklariert; die Aufzeichnungen kommen von den Entitäten, die das untenstehende Attribut tragen. Jedes Ergebnis hat sein Ziel, deshalb muss die Leiste nichts entscheiden, was ein Klick bedeutet.
   providers:
     title: Anbieter
     body: |
-      Ein Anbieter ist eine Familie von auffindbaren Dingen. Die Implementierung der Schnittstelle ist die gesamte Registrierung – die Autokonfiguration kennzeichnet ihn, sodass ein in einer Anwendung geschriebener Anbieter durch seine Existenz der Suche beitritt. Dies sind die, die hier antworten, durch den Namen, auf den sich eine Abfrage einschränkt.
+      Ein Anbieter ist eine Familie von auffindbaren Dingen. Die Implementierung der Schnittstelle reicht aus, um ihn zu registrieren — die Autokonfiguration markiert ihn, sodass ein Anbieter, der in einer Anwendung geschrieben ist, durch seine Existenz in die Suche eintritt. Hier sind die, die hier reagieren, unter dem Namen, mit dem eine Anfrage eingegrenzt werden kann.
   entities:
     title: 'Durchsuchbare Entitäten'
     body: |
-      Die Klasse sagt, dass eine Entität auffindbar ist; ihre Eigenschaften sagen, wonach, jede mit ihrer Art – ein Titel wird gelesen, eine Menge ist eine Zahl, eine Adresse ist ganz oder nichts – und die Art entscheidet sowohl über das SQL als auch über die Punkte. Sechs der sieben Bewertungsfunktionen des Erbes waren diese Liste im Verborgenen. Der siebte argumentierte, und dieser nennt eine Bewertungsgruppe; die Entität, deren Antwort davon abhängt, wer fragt, fügt provider: true hinzu und erhält einen eigenen Anbieter.
-    empty: 'Keine Entität deklariert das Attribut in dieser Anwendung bisher – Seitenresultate funktionieren weiterhin.'
+      Die Klasse sagt, dass eine Entität durchsuchbar ist; ihre Eigenschaften sagen, worauf, jede mit ihrer Art — ein Titel ist lesbar, ein Betrag ist eine Zahl, eine Adresse ist ganz oder gar nicht — und die Art entscheidet über SQL wie über Punkte. Sechs der sieben Bewertungsfunktionen des Legacy waren diese Liste verkleidet. Die siebte argumentierte, und diese benennt eine Bewertungsart; die Entität, deren Antwort davon abhängt, wer fragt, fügt provider: true hinzu und erhält ihren eigenen Anbieter.
+    empty: 'Keine Entität trägt bisher das Attribut in dieser Anwendung — die Ergebnisse der Seiten funktionieren trotzdem.'
     fields: Felder
     scoring: 'Bewertet nach'
     contexts: Kontexte
-    own_provider: 'Von einem eigenen Anbieter bereitgestellt.'
+    own_provider: 'Von einem speziellen Anbieter bereitgestellt.'
   api:
     title: 'Die API'
     body: |
-      Ein Ergebnis ist eine Entität, daher ist sein Endpunkt die Sammlung dieser Entität und nichts anderes. Das TypeScript-Repository, das aus derselben PHP-Klasse generiert wurde, ruft es auf, ohne gesagt zu bekommen, wo es sich befindet – genau das verwendet das obige Feld.
+      Ein Ergebnis ist eine Entität, daher ist ihr Endpunkt die Sammlung dieser Entität und nichts anderes. Das aus derselben PHP-Klasse generierte TypeScript-Repository ruft sie auf, ohne dass man ihm sagt, wo es ist — das ist, was das obige Feld verwendet.
     query: Abfrageparameter
-    query_search: 'Wonach gesucht wird. Eine leere Abfrage ergibt nichts statt alles.'
-    query_context: 'Von wo die Suche ausgeführt wird, was entscheidet, was sie beantworten kann. Gelieferte Kontexte :'
-    query_length: 'Wie viele Ergebnisse. Abwesend entscheidet die Bundle-Konfiguration.'
+    query_search: 'Wonach wir suchen. Eine leere Abfrage liefert nichts zurück, und nicht alles.'
+    query_context: 'Von wo die Suche erfolgt, was entscheidet, worauf sie antworten kann. Gelieferte Kontexte:'
+    query_length: 'Wie viele Ergebnisse. Abwesend entscheidet die Konfiguration des Bundles.'
   translations:
     title: Übersetzungen
     body: |
-      Die Leiste liest ihre eigenen Bezeichnungen von den vier Seiten der Komponente, sodass ein Platzhalter niemals im Markup geschrieben wird. Die Ergebnistitel hingegen stammen entweder aus dem Datensatz selbst oder vom Routenamen – das Übersetzen dieser ist noch nicht implementiert, und eine Seite zeigt derzeit ihren Routenamen in menschenlesbarer Form an.
+      Die Leiste liest ihre Bezeichnungen auf den vier Seiten der Komponente, daher wird kein Platzhalter im Markup geschrieben. Die Titel der Ergebnisse stammen von der Aufzeichnung oder dem Routennamen — sie zu übersetzen ist noch nicht angeschlossen, und eine Seite zeigt heute ihren humanisierten Routennamen an.
 
 es:
-  page_title: Buscar
-  document_title: 'Una búsqueda en todas las páginas y registros'
+  page_title: Búsqueda
+  document_title: 'Una búsqueda a través de las páginas y los registros'
   page_description: 'Un solo campo de búsqueda para todo tipo de resultados — páginas del enrutador, registros de las entidades — cada proveedor registrado implementando una interfaz.'
   page_icon: 'ph:bold/lupa'
   try:
-    title: Pruébalo
+    title: Intentar
     body: |
-      Un campo, todo tipo de resultado. Los nombres de las páginas provienen del enrutador y no necesitan declaración; los registros provienen de las entidades que llevan el atributo a continuación. Cada resultado lleva a dónde va, por lo que la barra no tiene nada que decidir sobre lo que significa un clic.
+      Un solo campo, todos los tipos de resultado. Las páginas vienen del enrutador y no se declaran en ninguna parte; los registros provienen de las entidades que tienen el atributo más abajo. Cada resultado lleva su destino, por lo que la barra no tiene que decidir qué significa un clic.
   providers:
     title: Proveedores
     body: |
-      Un proveedor es una familia de cosas encontrables. Implementar la interfaz es todo el registro — la autoconfiguración lo etiqueta, por lo que un proveedor escrito en una aplicación se une a la búsqueda al existir. Estos son los que responden aquí, por el nombre al que una consulta se restringe.
+      Un proveedor es una familia de cosas encontrables. Implementar la interfaz es suficiente para registrarlo; la autoconfiguración lo etiqueta, así que un proveedor escrito en una aplicación se une a la búsqueda al existir. Aquí están los que responden aquí, bajo el nombre por el cual se puede restringir una consulta.
   entities:
     title: 'Entidades buscables'
     body: |
-      La clase dice que una entidad es encontrable; sus propiedades dicen sobre qué, cada una con su tipo — un título se lee, una cantidad es una cifra, una dirección es total o nada — y el tipo decide tanto el SQL como los puntos. Seis de las siete funciones de puntuación del legado eran esa lista disfrazada. La séptima razonaba, y esa nombra una clase de puntuación; la entidad cuya respuesta depende de quién pregunta añade provider: true y obtiene un proveedor propio.
-    empty: 'Ninguna entidad declara el atributo en esta aplicación aún — los resultados de la página aún funcionan.'
+      La clase dice que una entidad es buscable; sus propiedades dicen sobre qué, cada una con su naturaleza: un título se lee, un monto es un número, una dirección es completa o nada; y la naturaleza decide el SQL como los puntos. Seis de las siete funciones de puntuación del legado eran esta lista disfrazada. La séptima razonaba, y esa nombra una clase de puntuación; la entidad cuya respuesta depende de quién pregunta agrega provider: true y obtiene su propio proveedor.
+    empty: 'Ninguna entidad lleva aún el atributo en esta aplicación; los resultados de páginas funcionan igual.'
     fields: Campos
     scoring: 'Puntuado por'
     contexts: Contextos
-    own_provider: 'Servido por un proveedor propio.'
+    own_provider: 'Proporcionado por un proveedor dedicado.'
   api:
     title: 'La API'
     body: |
-      Un resultado es una entidad, por lo que su punto final es la colección de esa entidad y nada más. El repositorio de TypeScript generado a partir de la misma clase PHP lo llama sin ser informado de dónde está — que es lo que utiliza el campo anterior.
+      Un resultado es una entidad, por lo que su endpoint es la colección de esa entidad y nada más. El repositorio TypeScript generado a partir de la misma clase PHP lo llama sin que se le diga dónde está; esto es lo que utiliza el campo anterior.
     query: 'Parámetros de consulta'
-    query_search: 'Qué se está buscando. Una consulta vacía no responde nada en lugar de todo.'
-    query_context: 'Desde dónde se realiza la búsqueda, lo que decide lo que puede responder. Contextos enviados:'
+    query_search: 'Lo que buscamos. Una consulta vacía no responde nada, y no todo.'
+    query_context: 'De dónde se realiza la búsqueda, lo que decide lo que puede responder. Contextos entregados:'
     query_length: 'Cuántos resultados. Ausente, la configuración del paquete decide.'
   translations:
     title: Traducciones
     body: |
-      La barra lee sus propias etiquetas de las cuatro caras del componente, por lo que nunca se escribe un marcador de posición en el marcado. Los títulos de los resultados, por otro lado, provienen del propio registro o del nombre de la ruta — traducir esos aún no está cableado, y una página actualmente muestra su nombre de ruta humanizado.
+      La barra lee sus etiquetas en las cuatro caras del componente, así que ningún placeholder se escribe en el markup. Los títulos de resultados, por otro lado, provienen del registro o del nombre de ruta; traducirlos aún no está cableado, y una página muestra hoy su nombre de ruta humanizado.
 
 fa:
   page_title: جستجو
@@ -200,68 +199,69 @@ fa:
   page_description: 'یک فیلد جستجو برای همه نوع نتیجه — صفحه‌ها از مسیریاب، رکوردها از موجودیت‌ها — و هر فراهم‌کننده با پیاده‌سازی یک اینترفیس ثبت می‌شود.'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: 'تجربه کنید'
+    title: 'تلاش کنید'
     body: |
-      یک فیلد، هر نوع نتیجه. نام‌های صفحه از روتر می‌آیند و نیازی به اعلام ندارند؛ رکوردها از موجودیت‌هایی می‌آیند که ویژگی زیر را دارند. هر نتیجه نشان می‌دهد که به کجا می‌رود، بنابراین نوار هیچ تصمیمی در مورد معنای یک کلیک ندارد.
+      یک فیلد، همه انواع نتیجه. صفحات از مسیریاب می‌آیند و در هیچ‌جا اعلام نمی‌شوند؛ سوابق از موجودیت‌هایی می‌آیند که ویژگی پایین‌تر را دارند. هر نتیجه مقصد خود را دارد، بنابراین نوار هیچ چیزی برای تصمیم‌گیری در مورد معنی یک کلیک ندارد.
   providers:
     title: تأمین‌کنندگان
     body: |
-      یک تأمین‌کننده یک خانواده از چیزهای قابل پیدا کردن است. پیاده‌سازی رابط، کل ثبت‌نام است — خودکارسازی آن را برچسب‌گذاری می‌کند، بنابراین یک تأمین‌کننده که در یک برنامه نوشته شده است، با وجود آن به جستجو ملحق می‌شود. این‌ها کسانی هستند که در اینجا پاسخ می‌دهند، بر اساس نامی که یک پرسش خود را به آن محدود می‌کند.
+      یک تأمین‌کننده، یک خانواده از چیزهای قابل پیدا کردن است. پیاده‌سازی رابط کافی است تا آن را ثبت کند — پیکربندی خودکار آن را برچسب‌گذاری می‌کند، بنابراین یک تأمین‌کننده که در یک برنامه نوشته شده به جستجو می‌پیوندد و وجود دارد. اینجا کسانی هستند که در اینجا پاسخ می‌دهند، تحت نامی که یک درخواست می‌تواند محدود شود.
   entities:
     title: 'موجودیت‌های قابل جستجو'
     body: |
-      کلاس می‌گوید یک موجودیت قابل پیدا کردن است؛ ویژگی‌های آن می‌گویند بر روی چه چیزی، هر کدام با نوع خود — یک عنوان خوانده می‌شود، یک مقدار یک عدد است، یک آدرس یا کامل است یا هیچ — و نوع، هم SQL و هم امتیازها را تعیین می‌کند. شش مورد از هفت تابع امتیازدهی میراث، همان لیست در لباس مبدل بودند. هفتمی استدلال کرد و آن یکی یک کلاس امتیازدهی را نام‌گذاری می‌کند؛ موجودیتی که پاسخ آن به اینکه چه کسی می‌پرسد بستگی دارد، تأمین‌کننده: true را اضافه می‌کند و یک تأمین‌کننده خاص خود را دریافت می‌کند.
-    empty: 'هیچ موجودیتی هنوز ویژگی را در این برنامه اعلام نکرده است — نتایج صفحه همچنان کار می‌کنند.'
+      کلاس می‌گوید که یک موجودیت قابل جستجو است؛ ویژگی‌های آن می‌گویند که بر چه چیزی، هر کدام با نوع خود — یک عنوان قابل خواندن است، یک مبلغ یک عدد است، یک آدرس کامل یا هیچ — و نوع SQL را مانند نقاط تعیین می‌کند. شش از هفت عملکرد امتیازدهی از قدیم، این لیست را پنهان کرده بودند. هفتمی استدلال می‌کرد و آن یکی یک کلاس امتیازدهی را نامگذاری می‌کند؛ موجودیتی که پاسخ آن به درخواست‌کننده بستگی دارد، provider: true را اضافه می‌کند و تأمین‌کننده خود را دریافت می‌کند.
+    empty: 'هیچ موجودیتی هنوز ویژگی را در این برنامه ندارد — نتایج صفحات با این حال کار می‌کنند.'
     fields: فیلدها
     scoring: 'امتیازدهی شده توسط'
-    contexts: زمینه‌ها
-    own_provider: 'توسط یک تأمین‌کننده خاص خود سرویس‌دهی می‌شود.'
+    contexts: متن‌ها
+    own_provider: 'توسط یک تأمین‌کننده اختصاصی ارائه شده است.'
   api:
     title: API
     body: |
-      یک نتیجه یک موجودیت است، بنابراین نقطه پایانی آن مجموعه‌ای از آن موجودیت و هیچ چیز دیگر است. مخزن TypeScript که از همان کلاس PHP تولید شده است، بدون اینکه به او گفته شود کجاست، آن را فراخوانی می‌کند — که همان چیزی است که فیلد بالا از آن استفاده می‌کند.
-    query: 'پارامترهای پرسش'
-    query_search: 'چه چیزی در حال جستجو است. یک پرسش خالی پاسخ هیچ چیزی را نمی‌دهد تا همه چیز را.'
-    query_context: 'جایی که جستجو از آن انجام می‌شود، که تعیین می‌کند چه چیزی ممکن است پاسخ دهد. زمینه‌های ارسال شده:'
-    query_length: 'چند نتیجه. در صورت نبود، پیکربندی بسته تصمیم می‌گیرد.'
+      یک نتیجه یک موجودیت است، بنابراین نقطه پایانی آن مجموعه‌ای از این موجودیت و هیچ چیز دیگر است. مخزن TypeScript که از همان کلاس PHP تولید شده است، بدون اینکه به او بگویند کجاست، آن را صدا می‌زند — این همان چیزی است که فیلد بالا استفاده می‌کند.
+    query: 'پارامترهای درخواست'
+    query_search: 'آنچه را که جستجو می‌کنیم. یک درخواست خالی هیچ پاسخی نمی‌دهد، و نه همه چیز.'
+    query_context: 'از کجا جستجو انجام می‌شود، که تصمیم می‌گیرد چه پاسخی می‌تواند بدهد. متن‌های ارائه شده:'
+    query_length: 'چند نتیجه. در صورت عدم وجود، پیکربندی بسته تصمیم می‌گیرد.'
   translations:
     title: ترجمه‌ها
     body: |
-      نوار برچسب‌های خود را از چهار سمت مؤلفه می‌خواند، بنابراین یک نشان‌گر هرگز در نشانه‌گذاری نوشته نمی‌شود. از سوی دیگر، عناوین نتایج از رکورد خود یا از نام مسیر می‌آیند — ترجمه آن‌ها هنوز راه‌اندازی نشده است، و یک صفحه در حال حاضر نام مسیر خود را به صورت انسانی نمایش می‌دهد.
+      نوار برچسب‌های خود را در چهار وجه کامپوننت می‌خواند، بنابراین هیچ placeholder‌ای در markup نوشته نمی‌شود. عناوین نتایج، خود، از ثبت‌نام یا نام مسیر می‌آیند — ترجمه آن‌ها هنوز کابل‌کشی نشده است، و یک صفحه امروز نام مسیر انسانی خود را نمایش می‌دهد.
 
 fi:
   page_title: Haku
-  document_title: 'Yksi haku sivuilla ja tiedoissa'
+  document_title: 'Haku sivujen ja tallennusten läpi'
   page_description: 'Yksi hakukenttä kaikenlaisille tuloksille — sivut reitittimestä, tietueet entiteeteistä — ja jokainen tarjoaja rekisteröityy toteuttamalla yhden rajapinnan.'
   page_icon: 'ph:bold/magnifying-glass'
   try:
     title: Kokeile
     body: |
-      Yksi kenttä, kaikentyyppiset tulokset. Sivun nimet tulevat reitittimestä, eikä niitä tarvitse ilmoittaa; tietueet tulevat alla olevan attribuutin sisältävistä entiteeteistä. Jokainen tulos kertoo, minne se menee, joten palkilla ei ole päätettävää siitä, mitä klikkaus tarkoittaa.
+      Yksi kenttä, kaikki tulostyypit. Sivut tulevat reitittimestä eikä niitä ilmoiteta missään; tallennukset tulevat entiteeteistä, joilla on alempi attribuutti. Jokaisella tuloksella on oma kohteensa, joten palkki ei päätä, mitä napsautus tarkoittaa.
   providers:
-    title: Palveluntarjoajat
+    title: Toimittajat
     body: |
-      Palveluntarjoaja on yksi perhe löydettävissä olevista asioista. Käyttöliittymän toteuttaminen on koko rekisteröinti — automaattinen konfigurointi merkitsee sen, joten sovelluksessa kirjoitettu palveluntarjoaja liittyy hakuun olemalla olemassa. Nämä ovat niitä, jotka vastaavat täällä, nimellä, johon kysely rajoittuu.
+      Toimittaja on perhe löydettävissä olevista asioista. Käyttöliittymän toteuttaminen riittää sen rekisteröimiseksi — automaattinen konfigurointi merkitsee sen, joten sovelluksessa kirjoitettu toimittaja liittyy hakuun olemalla olemassa. Tässä ovat ne, jotka vastaavat täällä, nimellä, jonka mukaan pyyntö voidaan rajoittaa.
   entities:
     title: 'Haettavat entiteetit'
     body: |
-      Luokka sanoo, että entiteetti on löydettävissä; sen ominaisuudet sanovat, mihin, jokainen omalla tavallaan — otsikko luetaan, määrä on luku, osoite on kokonainen tai ei mitään — ja tyyppi päättää sekä SQL:stä että pisteistä. Kuusi seitsemästä perinnöstä oli tuo lista naamioituna. Seitsemäs järkeili, ja tuo nimeää pisteytysluokan; entiteetti, jonka vastaus riippuu siitä, kuka kysyy, lisää provider: true ja saa oman palveluntarjoajan.
-    empty: 'Yksikään entiteetti ei ole vielä ilmoittanut attribuuttia tässä sovelluksessa — sivutulokset toimivat silti.'
+      Luokka sanoo, että entiteetti on haettavissa; sen ominaisuudet kertovat, mihin, jokainen omalla luonteellaan – otsikko luetaan, määrä on numero, osoite on kokonainen tai ei mitään – ja luonne päättää SQL:n kuten pisteet. Kuusi seitsemästä vanhan järjestelmän pisteytysfunktiosta olivat tämä naamioitu lista. Seitsemäs järkeili, ja se nimeää pisteytysluokan; entiteetti, jonka vastaus riippuu siitä, kuka kysyy, lisää provider: true ja saa oman toimittajansa.
+    empty: 'Yksiäkään entiteettejä ei ole vielä, joilla on attribuutti tässä sovelluksessa — sivutulokset toimivat silti.'
     fields: Kentät
     scoring: Pisteytetty
     contexts: Kontekstit
-    own_provider: 'Palvelun tarjoaa oma palveluntarjoaja.'
+    own_provider: 'Tarjoaa omistettu toimittaja.'
   api:
     title: API
     body: |
-      Tulos on entiteetti, joten sen päätepiste on kyseisen entiteetin kokoelma eikä mitään muuta. TypeScript-repositorio, joka on luotu samasta PHP-luokasta, kutsuu sitä ilman, että sille kerrotaan, missä se on — mikä on se, mitä yllä oleva kenttä käyttää.
-    query: Kyselyparametrit
-    query_search: 'Mitä etsitään. Tyhjään kyselyyn ei vastata mitään sen sijaan, että vastattaisiin kaikkeen.'
-    query_context: 'Mistä haku tehdään, mikä päättää, mihin se voi vastata. Lähetetyt kontekstit :'
-    query_length: 'Kuinka monta tulosta. Poissa ollessa, paketin konfigurointi päättää.'
+      Tulosta on entiteetti, joten sen päätepiste on tämän entiteetin kokoelma eikä mitään muuta. TypeScript-repositorio, joka on luotu samasta PHP-luokasta, kutsuu sitä ilman, että sille sanotaan, missä se on — tätä kenttä yllä oleva käyttää.
+    query: Pyyntöparametrit
+    query_search: 'Mitä etsitään. Tyhjällä kyselyllä ei ole vastausta, eikä kaikkeen.'
+    query_context: 'Mistä haku tehdään, mikä päättää, mihin se voi vastata. Toimitetut kontekstit:'
+    query_length: 'Kuinka monta tulosta. Poissa ollessa, paketin konfiguraatio päättää.'
   translations:
     title: Käännökset
-    body: 'Palkki lukee omat tunnisteensa komponentin neljästä pinnasta, joten paikkaajaa ei koskaan kirjoiteta merkkaukseen. Tulostekstit puolestaan tulevat itse tietueesta tai reitin nimestä — niiden kääntäminen ei ole vielä kytketty, ja sivu näyttää tällä hetkellä reitin nimen ihmismäisenä.'
+    body: |
+      Palkki lukee etikettinsä komponentin neljästä sivusta, joten mitään paikkamerkkiä ei kirjoiteta merkintään. Tulosten otsikot taas tulevat tallennuksesta tai reitin nimestä — niiden kääntäminen ei ole vielä kytketty, ja sivu näyttää tänään ihmistettävän reitin nimensä.
 
 fr:
   page_title: Recherche
@@ -300,318 +300,318 @@ fr:
 
 he:
   page_title: חיפוש
-  document_title: 'חיפוש אחד בעמודים וברשומות'
+  document_title: 'חיפוש בעמודים וברשומות'
   page_description: 'שדה חיפוש אחד לכל סוגי התוצאות — עמודים מהנתב, רשומות מהישויות — וכל ספק נרשם על ידי מימוש ממשק אחד.'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: 'נסה את זה'
+    title: נסה
     body: |
-      שדה אחד, כל סוגי התוצאות. שמות העמודים מגיעים מהנתב ואינם דורשים הצהרה; רשומות מגיעות מהיישויות הנושאות את המאפיין למטה. כל תוצאה נושאת את היעד שלה, כך שהשורה אינה צריכה להחליט מה המשמעות של לחיצה.
+      שדה אחד, כל סוגי התוצאות. העמודים מגיעים מהנתב ולא מצהירים על עצמם בשום מקום; הרשומות מגיעות מהישויות הנושאות את האטрибוט הנמוך יותר. כל תוצאה נושאת את היעד שלה, כך שהשורת הכלים לא צריכה להחליט מה משמעות הלחיצה.
   providers:
     title: ספקים
     body: |
-      ספק הוא משפחה אחת של דברים שניתן למצוא. יישום הממשק הוא כל ההרשמה — תיוג אוטומטי מסמן זאת, כך שספק שנכתב ביישום מצטרף לחיפוש על ידי קיום. אלו הם הספקים שעונים כאן, לפי השם שהשאילתה מגבילה את עצמה אליו.
+      ספק הוא משפחה של דברים שניתן למצוא. יישום הממשק מספיק כדי לרשום אותו — ההגדרה האוטומטית מתייגת אותו, כך שספק שנכתב באפליקציה מצטרף לחיפוש על ידי קיומו. הנה אלו שמגיבים כאן, תחת השם שממנו ניתן לצמצם בקשה.
   entities:
-    title: 'יישויות ניתנות לחיפוש'
+    title: 'ישויות שניתן לחפש'
     body: |
-      המחלקה אומרת שישות ניתנת למציאה; המאפיינים שלה אומרים על מה, כל אחד עם הסוג שלו — כותרת נקראת, כמות היא מספר, כתובת היא שלמה או לא כלום — והסוג קובע גם את ה-SQL וגם את הנקודות. שישה מתוך שבעת פונקציות הניקוד של המורשת היו אותה רשימה בתחפושת. השביעי היה בעל היגיון, וזה אחד שנקרא כיתת ניקוד; הישות whose answer depends on who is asking מוסיפה provider: true ומקבלת ספק משלה.
-    empty: 'עדיין אין ישות המצהירה על המאפיין ביישום הזה — תוצאות העמוד עדיין פועלות.'
+      המחלקה אומרת שישות היא ניתנת לחיפוש; המאפיינים שלה אומרים על מה, כל אחד עם הטבע שלו — כותרת נקראת, סכום הוא מספר, כתובת היא שלמה או כלום — והטבע קובע את ה-SQL כמו נקודות. שישה מתוך שבעת פונקציות הניקוד של המורשת היו רשימה זו מחופשת. השביעית הסיקה, וזו מכנה מחלקת ניקוד; הישות שהתשובה שלה תלויה במי ששואל מוסיפה provider: true ומקבלת את ספקה שלה.
+    empty: 'אין עדיין ישויות שנושאות את האטрибוט באפליקציה הזו — תוצאות של עמודים פועלות בכל מקרה.'
     fields: שדות
-    scoring: 'ניקוד לפי'
+    scoring: 'ניקוד על ידי'
     contexts: הקשרים
-    own_provider: 'מסופק על ידי ספק משלו.'
+    own_provider: 'מוזן על ידי ספק ייעודי.'
   api:
     title: ה-API
     body: |
-      תוצאה היא ישות, כך שהנקודה שלה היא האוסף של אותה ישות ושום דבר נוסף. מאגר ה-TypeScript שנוצר מאותה מחלקת PHP קורא לה מבלי שיגידו לו היכן היא — מה שהשדה למעלה משתמש בו.
-    query: 'פרמטרי שאילתה'
-    query_search: 'מה מחפשים. שאילתה ריקה לא עונה על כלום ולא על הכל.'
-    query_context: 'מאיפה מתבצע החיפוש, מה שמחליט מה היא עשויה לענות. הקשרים שנשלחו :'
-    query_length: 'כמה תוצאות. בהיעדרן, קונפיגורציית החבילה מחליטה.'
+      תוצאה היא ישות, כך שהנקודת קצה שלה היא האוסף של ישות זו ולא כל דבר אחר. מאגר TypeScript שנוצר מאותה מחלקת PHP קורא לה בלי שיגידו לו היכן היא נמצאת — זה מה שהשדה למעלה משתמש בו.
+    query: 'פרמטרי בקשה'
+    query_search: 'מה שאנחנו מחפשים. בקשה ריקה לא מחזירה דבר, ולא את הכל.'
+    query_context: 'מאיפה החיפוש מתבצע, מה שקובע מה הוא יכול להשיב. הקשרים המסופקים:'
+    query_length: 'כמה תוצאות. בהיעדרן, ההגדרה של החבילה קובעת.'
   translations:
     title: תרגומים
     body: |
-      השורה קוראת את התוויות שלה מהארבעה צדדים של הרכיב, כך שאין מקום למילוי בשפה. כותרות התוצאות, לעומת זאת, מגיעות מהרשומה עצמה או משם הנתיב — תרגום שלהם עוד לא מחובר, ועכשיו עמוד מציג את שם הנתיב בצורה אנושית.
+      השורת כלים קוראת את הכותרות שלה בארבע הפנים של הרכיב, כך שאין אף placeholder שנכתב בקוד. כותרות התוצאות, מצד שני, מגיעות מהרשומה או משם הנתיב — לתרגם אותן עדיין לא מחובר, ועכשיו עמוד מציג את שם הנתיב המנוסח שלו.
 
 hi:
-  page_title: खोजें
-  document_title: 'पृष्ठों और रिकॉर्ड में एक खोज'
+  page_title: खोज
+  document_title: 'पृष्ठों और रिकॉर्ड के माध्यम से एक खोज'
   page_description: 'हर तरह के परिणाम के लिए एक खोज फ़ील्ड — राउटर से पेज, एंटिटी से रिकॉर्ड — हर प्रदाता एक इंटरफ़ेस लागू करके पंजीकृत।'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: 'इसे आजमाएं'
+    title: 'कोशिश करें'
     body: |
-      एक फ़ील्ड, हर प्रकार का परिणाम। पृष्ठ नाम राउटर से आते हैं और किसी घोषणा की आवश्यकता नहीं होती; रिकॉर्ड उन एंटिटीज़ से आते हैं जो नीचे उल्लेखित विशेषता लेकर आती हैं। प्रत्येक परिणाम में यह होता है कि यह कहाँ जाता है, इसलिए बार को यह निर्णय लेने की आवश्यकता नहीं होती कि एक क्लिक का क्या अर्थ है।
+      एक ही फ़ील्ड, सभी प्रकार के परिणाम। पृष्ठ राउटर से आते हैं और कहीं भी घोषित नहीं होते; रिकॉर्ड उन संस्थाओं से आते हैं जिनमें निम्नलिखित विशेषता होती है। प्रत्येक परिणाम का अपना गंतव्य होता है, इसलिए बार को यह तय करने के लिए कुछ नहीं है कि क्लिक का क्या मतलब है।
   providers:
     title: प्रदाता
     body: |
-      एक प्रदाता खोजे जाने योग्य वस्तुओं का एक परिवार है। इंटरफ़ेस को लागू करना पूरी पंजीकरण प्रक्रिया है - ऑटो-कॉन्फ़िगरेशन इसे चिह्नित करता है, इसलिए एक एप्लिकेशन में लिखा गया प्रदाता अपने अस्तित्व से खोज में शामिल होता है। ये वही हैं जो यहाँ उत्तर देते हैं, उस नाम से जिससे एक क्वेरी खुद को सीमित करती है।
+      एक प्रदाता, खोजने योग्य चीजों का एक परिवार है। इंटरफ़ेस को लागू करना इसे पंजीकृत करने के लिए पर्याप्त है — स्व-संरचना इसे टैग करती है, इसलिए एक एप्लिकेशन में लिखा प्रदाता खोज में शामिल हो जाता है। यहाँ वे हैं जो यहाँ उत्तर देते हैं, उस नाम के तहत जिसके द्वारा एक अनुरोध को सीमित किया जा सकता है।
   entities:
-    title: 'खोजे जाने योग्य एंटिटीज़'
+    title: 'खोजने योग्य संस्थाएँ'
     body: |
-      क्लास बताती है कि एक एंटिटी खोजने योग्य है; इसकी विशेषताएँ बताती हैं कि किस पर, प्रत्येक अपने प्रकार के साथ - एक शीर्षक पढ़ा जाता है, एक मात्रा एक आंकड़ा है, एक पता सम्पूर्ण या कुछ नहीं है - और प्रकार SQL और बिंदुओं को निर्धारित करता है। विरासत के सात में से छह स्कोरिंग फ़ंक्शन उस सूची में छिपे हुए थे। सातवाँ तर्क करता है, और वही एक स्कोरिंग क्लास का नाम देता है; एंटिटी जिसका उत्तर उन पर निर्भर करता है जो पूछ रहे हैं, प्रदाता: सत्य जोड़ता है और अपना प्रदाता प्राप्त करता है।
-    empty: 'इस एप्लिकेशन में अभी तक कोई एंटिटी इस विशेषता की घोषणा नहीं करती - पृष्ठ परिणाम फिर भी कार्य करते हैं।'
-    fields: फ़ील्ड
+      क्लास कहती है कि एक संस्था खोजने योग्य है; इसकी विशेषताएँ बताती हैं कि किस पर, प्रत्येक अपनी प्रकृति के साथ — एक शीर्षक पढ़ा जाता है, एक राशि एक संख्या होती है, एक पता पूर्ण या कुछ नहीं होता है — और प्रकृति SQL को अंक के रूप में निर्धारित करती है। विरासत की सात में से छह स्कोर फ़ंक्शन इसी सूची में छिपे हुए थे। सातवाँ तर्क करता था, और वह एक स्कोरिंग क्लास का नाम देता है; वह संस्था जिसकी प्रतिक्रिया इस पर निर्भर करती है कि कौन पूछता है, provider: true जोड़ती है और अपना खुद का प्रदाता प्राप्त करती है।
+    empty: 'इस एप्लिकेशन में अभी तक कोई संस्था इस विशेषता को नहीं रखती है — पृष्ठों के परिणाम फिर भी काम करते हैं।'
+    fields: क्षेत्र
     scoring: 'स्कोर किया गया'
     contexts: संदर्भ
-    own_provider: 'अपने स्वयं के प्रदाता द्वारा सेवा दी गई।'
+    own_provider: 'एक समर्पित प्रदाता द्वारा सेवा दी गई।'
   api:
     title: API
     body: |
-      एक परिणाम एक एंटिटी है, इसलिए इसका एंडपॉइंट उस एंटिटी का संग्रह है और कुछ नहीं। TypeScript रिपॉजिटरी जो उसी PHP क्लास से उत्पन्न होती है, इसे बताए बिना कॉल करती है कि यह कहाँ है - जो ऊपर वाले फ़ील्ड का उपयोग करता है।
-    query: 'क्वेरी पैरामीटर'
-    query_search: 'क्या खोजा जा रहा है। एक खाली क्वेरी कुछ नहीं जवाब देती बल्कि सब कुछ।'
-    query_context: 'जहाँ से खोज की जा रही है, जो यह निर्णय करती है कि यह क्या उत्तर दे सकती है। भेजे गए संदर्भ:'
-    query_length: 'कितने परिणाम। अनुपस्थित होने पर, बंडल कॉन्फ़िगरेशन निर्णय लेता है।'
+      एक परिणाम एक संस्था है, इसलिए इसका एंडपॉइंट उस संस्था का संग्रह है और कुछ नहीं। TypeScript रिपॉजिटरी जो उसी PHP क्लास से उत्पन्न होती है, इसे बिना बताए कहाँ है — यह ऊपर दिए गए फ़ील्ड का उपयोग करती है।
+    query: 'अनुरोध पैरामीटर'
+    query_search: 'हम क्या खोज रहे हैं। एक खाली अनुरोध कुछ नहीं लौटाता है, और न ही सब कुछ।'
+    query_context: 'जहाँ से खोज की जा रही है, जो यह तय करता है कि यह क्या जवाब दे सकती है। प्रदान किए गए संदर्भ:'
+    query_length: 'कितने परिणाम। अनुपस्थित, बंडल की सेटिंग तय करती है।'
   translations:
     title: अनुवाद
     body: |
-      बार अपने स्वयं के लेबल चारों तरफ से घटक से पढ़ती है, इसलिए एक प्लेसहोल्डर मार्कअप में कभी नहीं लिखा जाता। दूसरी ओर, परिणाम शीर्षक स्वयं रिकॉर्ड से या रूट नाम से आते हैं - उनका अनुवाद अभी तक नहीं किया गया है, और एक पृष्ठ वर्तमान में अपने रूट नाम को मानवित दिखाता है।
+      बार अपने लेबल को घटक के चारों ओर पढ़ती है, इसलिए कोई प्लेसहोल्डर मार्कअप में नहीं लिखा जाता है। परिणामों के शीर्षक, वे रिकॉर्ड या मार्ग के नाम से आते हैं — उन्हें अनुवादित करना अभी तक कनेक्ट नहीं किया गया है, और एक पृष्ठ आज अपने मानवित मार्ग के नाम को प्रदर्शित करता है।
 
 id:
-  page_title: Cari
-  document_title: 'Satu pencarian di seluruh halaman dan catatan'
+  page_title: Pencarian
+  document_title: 'Sebuah pencarian di seluruh halaman dan catatan'
   page_description: 'Satu kolom pencarian untuk semua jenis hasil — halaman dari router, rekaman dari entitas — setiap penyedia terdaftar dengan mengimplementasikan satu antarmuka.'
   page_icon: 'ph:bold/magnifying-glass'
   try:
     title: Coba
     body: |
-      Satu field, setiap jenis hasil. Nama halaman berasal dari router dan tidak memerlukan deklarasi; catatan berasal dari entitas yang membawa atribut di bawah ini. Setiap hasil menunjukkan kemana arahnya, jadi bar tidak perlu memutuskan apa arti sebuah klik.
+      Satu kolom, semua jenis hasil. Halaman berasal dari router dan tidak terdaftar di mana pun; catatan berasal dari entitas yang memiliki atribut lebih rendah. Setiap hasil memiliki tujuannya, jadi bilah tidak perlu memutuskan apa arti sebuah klik.
   providers:
     title: Penyedia
     body: |
-      Penyedia adalah satu keluarga dari hal-hal yang dapat ditemukan. Mengimplementasikan antarmuka adalah seluruh pendaftaran — tag autokonfigurasi menandainya, sehingga penyedia yang ditulis dalam aplikasi bergabung dengan pencarian berdasarkan keberadaannya. Ini adalah yang menjawab di sini, berdasarkan nama yang dibatasi oleh kueri.
+      Sebuah penyedia adalah sekumpulan hal yang dapat ditemukan. Mengimplementasikan antarmuka sudah cukup untuk mendaftarkannya — konfigurasi otomatis menandainya, jadi penyedia yang ditulis dalam sebuah aplikasi bergabung dengan pencarian dengan adanya. Berikut adalah yang merespons di sini, di bawah nama yang dapat membatasi permintaan.
   entities:
     title: 'Entitas yang dapat dicari'
     body: |
-      Kelas menyatakan bahwa entitas dapat ditemukan; propertinya menyatakan tentang apa, masing-masing dengan jenisnya — sebuah judul dibaca, jumlah adalah angka, alamat adalah utuh atau tidak sama sekali — dan jenis menentukan baik SQL dan poin. Enam dari tujuh fungsi penilaian warisan adalah daftar itu dalam penyamaran. Yang ketujuh beralasan, dan yang satu itu menamai kelas penilaian; entitas yang jawabannya tergantung pada siapa yang bertanya menambahkan provider: true dan mendapatkan penyedia miliknya sendiri.
-    empty: 'Belum ada entitas yang menyatakan atribut dalam aplikasi ini — hasil halaman masih berfungsi.'
-    fields: Field
-    scoring: 'Diberi skor oleh'
+      Kelas menyatakan bahwa sebuah entitas dapat dicari; propertinya menjelaskan tentang apa, masing-masing dengan sifatnya — sebuah judul dapat dibaca, sebuah jumlah adalah angka, sebuah alamat adalah utuh atau tidak ada — dan sifatnya menentukan SQL seperti titik. Enam dari tujuh fungsi skor dari warisan adalah daftar yang menyamar ini. Yang ketujuh beralasan, dan yang itu menamai kelas penilaian; entitas yang jawabannya tergantung pada siapa yang meminta menambahkan provider: true dan mendapatkan penyedia sendiri.
+    empty: 'Tidak ada entitas yang memiliki atribut dalam aplikasi ini — hasil halaman tetap berfungsi.'
+    fields: Kolom
+    scoring: 'Dinilai oleh'
     contexts: Konteks
-    own_provider: 'Dilayani oleh penyedia miliknya sendiri.'
+    own_provider: 'Dilayani oleh penyedia khusus.'
   api:
     title: API
     body: |
-      Sebuah hasil adalah entitas, jadi endpointnya adalah koleksi dari entitas itu dan tidak ada yang lain. Repositori TypeScript yang dihasilkan dari kelas PHP yang sama memanggilnya tanpa diberi tahu di mana letaknya — yang digunakan oleh field di atas.
-    query: 'Parameter kueri'
-    query_search: 'Apa yang dicari. Kueri kosong tidak menjawab apa pun daripada segalanya.'
-    query_context: 'Di mana pencarian dilakukan, yang menentukan apa yang mungkin dijawab. Konteks yang dikirim:'
-    query_length: 'Berapa banyak hasil. Jika tidak ada, konfigurasi bundle memutuskan.'
+      Sebuah hasil adalah entitas, jadi endpoint-nya adalah koleksi dari entitas ini dan tidak ada yang lain. Repositori TypeScript yang dihasilkan dari kelas PHP yang sama memanggilnya tanpa diberitahu di mana ia berada — itu yang digunakan kolom di atas.
+    query: 'Parameter permintaan'
+    query_search: 'Apa yang dicari. Permintaan kosong tidak memberikan hasil, dan bukan semuanya.'
+    query_context: 'Dari mana pencarian dilakukan, yang menentukan apa yang dapat dijawab. Konteks yang disediakan:'
+    query_length: 'Jumlah hasil. Jika tidak ada, konfigurasi bundel yang menentukan.'
   translations:
     title: Terjemahan
     body: |
-      Bar membaca labelnya sendiri dari empat sisi komponen, jadi placeholder tidak pernah ditulis dalam markup. Judul hasil, di sisi lain, berasal dari catatan itu sendiri atau dari nama rute — menerjemahkan itu belum terhubung, dan halaman saat ini menunjukkan nama rutenya yang dihumanisasi.
+      Bilah membaca labelnya di keempat sisi komponen, jadi tidak ada placeholder yang ditulis dalam markup. Judul hasil, di sisi lain, berasal dari catatan atau nama rute — menerjemahkannya belum terhubung, dan sebuah halaman hari ini menampilkan nama rutenya yang dihumanisasi.
 
 it:
-  page_title: Cerca
-  document_title: 'Una ricerca su pagine e registri'
+  page_title: Ricerca
+  document_title: 'Una ricerca attraverso le pagine e i registri'
   page_description: "Un unico campo di ricerca per ogni tipo di risultato — pagine dal router, record dalle entità — ogni provider registrato implementando un'interfaccia."
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: Provalo
+    title: Prova
     body: |
-      Un campo, ogni tipo di risultato. I nomi delle pagine provengono dal router e non necessitano di dichiarazione; i record provengono dalle entità che portano l'attributo qui sotto. Ogni risultato indica dove va, quindi la barra non deve decidere cosa significa un clic.
+      Un solo campo, tutte le tipologie di risultato. Le pagine vengono dal router e non si dichiarano da nessuna parte; i registri provengono dalle entità che portano l'attributo sottostante. Ogni risultato porta la sua destinazione, quindi la barra non ha nulla da decidere su cosa significhi un clic.
   providers:
     title: Fornitori
     body: |
-      Un fornitore è una famiglia di cose rintracciabili. Implementare l'interfaccia è l'intera registrazione — l'autoconfigurazione lo etichetta, quindi un fornitore scritto in un'applicazione si unisce alla ricerca semplicemente esistendo. Questi sono quelli che rispondono qui, con il nome a cui una query si limita.
+      Un fornitore è una famiglia di cose trovabili. Implementare l'interfaccia è sufficiente per registrarlo — l'autoconfigurazione lo etichetta, quindi un fornitore scritto in un'applicazione si unisce alla ricerca semplicemente esistendo. Ecco quelli che rispondono qui, sotto il nome con cui una richiesta può essere ristretta.
   entities:
     title: 'Entità ricercabili'
     body: |
-      La classe indica che un'entità è rintracciabile; le sue proprietà indicano su cosa, ognuna con il suo tipo — un titolo è leggibile, un importo è un numero, un indirizzo è tutto o niente — e il tipo decide sia il SQL che i punti. Sei delle sette funzioni di punteggio dell'eredità erano quella lista travestita. La settima ragionava, e quella nomina una classe di punteggio; l'entità la cui risposta dipende da chi sta chiedendo aggiunge provider: true e ottiene un fornitore tutto suo.
-    empty: "Nessuna entità dichiara l'attributo in questa applicazione ancora — i risultati delle pagine funzionano comunque."
+      La classe dice che un'entità è ricercabile; le sue proprietà dicono su cosa, ognuna con la sua natura — un titolo è leggibile, un importo è un numero, un indirizzo è completo o nullo — e la natura decide del SQL come dei punti. Sei delle sette funzioni di punteggio del legacy erano questa lista travestita. La settima ragionava, e quella nomina una classe di scoring; l'entità di cui la risposta dipende da chi chiede aggiunge provider: true e ottiene il proprio fornitore.
+    empty: "Nessuna entità porta ancora l'attributo in questa applicazione — i risultati delle pagine funzionano comunque."
     fields: Campi
     scoring: 'Punteggiato da'
     contexts: Contesti
-    own_provider: 'Servito da un fornitore tutto suo.'
+    own_provider: 'Servita da un fornitore dedicato.'
   api:
     title: "L'API"
     body: |
-      Un risultato è un'entità, quindi il suo endpoint è la collezione di quell'entità e nient'altro. Il repository TypeScript generato dalla stessa classe PHP lo chiama senza essere detto dove si trova — ed è ciò che il campo qui sopra utilizza.
-    query: 'Parametri della query'
-    query_search: 'Cosa si sta cercando. Una query vuota non risponde a nulla piuttosto che a tutto.'
-    query_context: 'Da dove viene effettuata la ricerca, il che decide a cosa può rispondere. Contesti inviati:'
-    query_length: 'Quanti risultati. In assenza, la configurazione del pacchetto decide.'
+      Un risultato è un'entità, quindi il suo endpoint è la collezione di quest'entità e nient'altro. Il repository TypeScript generato dalla stessa classe PHP lo chiama senza che gli si dica dove si trova — è ciò che utilizza il campo sopra.
+    query: 'Parametri di richiesta'
+    query_search: 'Ciò che stiamo cercando. Una richiesta vuota non restituisce nulla, e non tutto.'
+    query_context: 'Da dove viene effettuata la ricerca, ciò che decide a cosa può rispondere. Contesti forniti:'
+    query_length: 'Quanti risultati. Assente, la configurazione del bundle decide.'
   translations:
     title: Traduzioni
     body: |
-      La barra legge le proprie etichette dalle quattro facce del componente, quindi un segnaposto non viene mai scritto nel markup. I titoli dei risultati, d'altra parte, provengono dal record stesso o dal nome della route — tradurre quelli non è ancora attivato, e una pagina attualmente mostra il suo nome di route umanizzato.
+      La barra legge le sue etichette nei quattro lati del componente, quindi nessun placeholder viene scritto nel markup. I titoli dei risultati, invece, provengono dal registro o dal nome della rotta — tradurli non è ancora cablato, e una pagina oggi mostra il suo nome di rotta umanizzato.
 
 ja:
   page_title: 検索
-  document_title: ページと記録を横断して検索する
+  document_title: ページとレコードを通じた検索
   page_description: あらゆる結果をひとつの検索欄で。ルーターからのページ、エンティティからのレコード。各プロバイダーはインターフェースを1つ実装するだけで登録されます。
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: 試してみる
+    title: 試す
     body: |
-      1つのフィールド、あらゆる種類の結果。ページ名はルーターから取得され、宣言は不要です。レコードは下に示された属性を持つエンティティから取得されます。各結果はどこに進むかを示しているため、バーはクリックが意味することについて何も決定する必要はありません。
+      一つのフィールド、すべての種類の結果。ページはルーターから来ており、どこにも宣言されていません；レコードは下に属性を持つエンティティから来ます。各結果はその宛先を持っているので、バーはクリックが何を意味するのかを決定する必要はありません。
   providers:
     title: プロバイダー
     body: |
-      プロバイダーは見つけられるものの一群です。インターフェースを実装することが全体の登録であり、自動構成によってタグ付けされるため、アプリケーションに記述されたプロバイダーは存在することで検索に参加します。これらは、クエリが制限される名前によってここで応答するものです。
+      プロバイダーとは、見つけられるものの家族です。インターフェースを実装するだけで登録されます — 自動構成がそれにタグを付けるので、アプリケーションに書かれたプロバイダーは存在することで検索に参加します。ここで応答するものは、要求を制限できる名前の下にあります。
   entities:
     title: 検索可能なエンティティ
     body: |
-      クラスはエンティティが見つけられることを示し、そのプロパティはそれぞれの種類に基づいて何を示すかを示します — タイトルは読み取り、金額は数字、住所は全体または無であり、種類はSQLとポイントの両方を決定します。レガシーの7つのスコアリング関数のうち6つはそのリストの偽装でした。7番目は推論され、その1つがスコアリングクラスの名前を付けます。誰が尋ねるかによって答えが決まるエンティティは、provider: trueを追加し、自分自身のプロバイダーを取得します。
-    empty: 'このアプリケーションではまだ属性を宣言しているエンティティはありません — ページ結果はまだ機能します。'
+      クラスはエンティティが検索可能であることを示します；そのプロパティは何に関してかを示し、それぞれにその性質があります — タイトルは読み取り可能で、金額は数字で、住所は完全か無かです — そして性質はSQLやポイントを決定します。レガシーのスコア機能の7つのうち6つはこのリストに変装していました。7番目は論理的で、それがスコアリングのクラスを名付けます；回答が誰が要求するかに依存するエンティティはprovider: trueを追加し、自分のプロバイダーを取得します。
+    empty: 'このアプリケーションにはまだ属性を持つエンティティがありません — ページの結果はそれでも機能します。'
     fields: フィールド
-    scoring: スコア付け
+    scoring: スコアリング
     contexts: コンテキスト
-    own_provider: 自分自身のプロバイダーによって提供されています。
+    own_provider: 専用プロバイダーによって提供されています。
   api:
     title: API
     body: |
-      結果はエンティティであり、そのエンドポイントはそのエンティティのコレクションであり、他には何もありません。同じPHPクラスから生成されたTypeScriptリポジトリは、どこにあるかを指示されずに呼び出されます — これは、上記のフィールドが使用しているものです。
-    query: クエリパラメーター
-    query_search: 探しているもの。空のクエリは、すべてではなく何も返しません。
-    query_context: 検索が行われる場所で、それが何に答えるかを決定します。出荷されたコンテキスト：
-    query_length: 結果の数。欠如している場合、バンドルの設定が決定します。
+      結果はエンティティであるため、そのエンドポイントはそのエンティティのコレクションであり、他には何もありません。同じPHPクラスから生成されたTypeScriptリポジトリは、どこにあるかを指示しなくてもそれを呼び出します — それが上記のフィールドで使用されるものです。
+    query: クエリパラメータ
+    query_search: 探しているもの。空のクエリは何も返答せず、すべてを返すわけではありません。
+    query_context: 検索が行われる場所、何に応答できるかを決定します。提供されるコンテキスト：
+    query_length: 結果の数。欠けている場合、バンドルの設定が決定します。
   translations:
     title: 翻訳
     body: |
-      バーはコンポーネントの4つの面から独自のラベルを読み取るため、プレースホルダーはマークアップには書かれません。一方、結果のタイトルはレコード自体またはルート名から取得されます — それらの翻訳はまだ接続されておらず、現在のページは人間らしく表示されたルート名を示しています。
+      バーはコンポーネントの四つの面にあるラベルを読み取るため、プレースホルダーはマークアップに記述されません。結果のタイトルは、記録またはルート名から来ます — 翻訳することはまだ配線されておらず、ページは今日その人間化されたルート名を表示します。
 
 ko:
   page_title: 검색
-  document_title: '페이지와 기록을 아우르는 검색'
+  document_title: '페이지와 기록을 통한 검색'
   page_description: '모든 종류의 결과를 위한 하나의 검색창 — 라우터의 페이지, 엔티티의 레코드 — 각 제공자는 인터페이스 하나만 구현하면 등록됩니다.'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: 해보기
+    title: 시도하기
     body: |
-      하나의 필드, 모든 종류의 결과. 페이지 이름은 라우터에서 가져오며 별도의 선언이 필요하지 않습니다; 레코드는 아래의 속성을 가진 엔티티에서 가져옵니다. 각 결과는 이동할 위치를 포함하므로, 바는 클릭의 의미에 대해 결정할 필요가 없습니다.
+      하나의 필드, 모든 종류의 결과. 페이지는 라우터에서 오고 어디에도 선언되지 않습니다; 기록은 더 낮은 속성을 지닌 엔티티에서 옵니다. 각 결과는 목적지를 가지고 있으므로, 바는 클릭이 무엇을 의미하는지 결정할 필요가 없습니다.
   providers:
     title: 제공자
     body: |
-      제공자는 찾을 수 있는 것들의 한 가족입니다. 인터페이스를 구현하는 것은 전체 등록입니다 — 자동 구성 태그가 이를 표시하므로, 애플리케이션에 작성된 제공자가 존재함으로써 검색에 참여합니다. 여기에서 응답하는 것은 쿼리가 제한하는 이름에 따라 다릅니다.
+      제공자는 찾을 수 있는 것들의 집합입니다. 인터페이스를 구현하는 것만으로도 등록됩니다 — 자동 구성은 태그를 붙이며, 따라서 애플리케이션에 작성된 제공자는 존재함으로써 검색에 참여하게 됩니다. 여기서는 요청이 제한될 수 있는 이름 아래 응답하는 것들이 있습니다.
   entities:
     title: '검색 가능한 엔티티'
     body: |
-      클래스는 엔티티가 찾을 수 있음을 말합니다; 그 속성은 각각 어떤 것인지, 종류에 따라 말합니다 — 제목은 읽히고, 양은 숫자이며, 주소는 전부이거나 아무것도 아닙니다 — 그리고 종류는 SQL과 포인트를 모두 결정합니다. 레거시의 일곱 가지 점수 함수 중 여섯 가지는 변장을 한 그 목록이었습니다. 일곱 번째는 논리적이었고, 그 하나가 점수 클래스를 명명합니다; 응답이 누가 요청하는지에 따라 달라지는 엔티티는 provider: true를 추가하고 자신의 제공자를 얻습니다.
-    empty: '이 애플리케이션에서 속성을 선언한 엔티티가 없습니다 — 페이지 결과는 여전히 작동합니다.'
+      클래스는 엔티티가 검색 가능하다고 말합니다; 그 속성들은 무엇에 대해 검색할 수 있는지를 말하며, 각각의 성격에 따라 — 제목은 읽을 수 있고, 금액은 숫자이며, 주소는 전체이거나 아무것도 아닙니다 — 성격은 포인트와 같은 SQL을 결정합니다. 레거시의 일곱 가지 점수 기능 중 여섯 가지는 이 변장된 목록이었습니다. 일곱 번째는 논리적이었으며, 그 클래스는 점수 매기기를 명명합니다; 응답이 요청하는 사람에 따라 달라지는 엔티티는 provider: true를 추가하고 자신의 제공자를 얻습니다.
+    empty: '이 애플리케이션에는 아직 속성이 있는 엔티티가 없습니다 — 페이지 결과는 여전히 작동합니다.'
     fields: 필드
-    scoring: '점수 기준'
+    scoring: '점수 매기기'
     contexts: 컨텍스트
-    own_provider: '자신의 제공자에 의해 제공됩니다.'
+    own_provider: '전용 제공자에 의해 제공됩니다.'
   api:
     title: API
     body: |
-      결과는 엔티티이므로, 그 엔드포인트는 해당 엔티티의 컬렉션이고 그 외에는 없습니다. 동일한 PHP 클래스에서 생성된 TypeScript 리포지토리는 그것이 어디에 있는지 알려주지 않고도 호출합니다 — 이것이 위의 필드에서 사용하는 것입니다.
+      결과는 엔티티이므로 엔드포인트는 이 엔티티의 컬렉션이며 그 외에는 아무것도 아닙니다. 동일한 PHP 클래스에서 생성된 TypeScript 리포지토리는 그 위치를 알려주지 않아도 호출합니다 — 이는 위 필드에서 사용됩니다.
     query: '쿼리 매개변수'
-    query_search: '무엇을 찾고 있는지. 빈 쿼리는 모든 것이 아니라 아무것도 응답하지 않습니다.'
-    query_context: '검색이 이루어지는 위치로, 어떤 응답을 할 수 있는지를 결정합니다. 제공되는 컨텍스트 :'
-    query_length: '결과 수. 없으면, 번들 구성에 의해 결정됩니다.'
+    query_search: '우리가 찾고 있는 것. 빈 쿼리는 아무것도 응답하지 않으며, 모든 것을 응답하지 않습니다.'
+    query_context: '검색이 이루어지는 위치, 이는 무엇을 응답할 수 있는지를 결정합니다. 제공된 컨텍스트:'
+    query_length: '결과 수. 없으면, 번들 설정이 결정합니다.'
   translations:
     title: 번역
     body: |
-      바는 구성 요소의 네 면에서 자신의 레이블을 읽으므로, 플레이스홀더는 마크업에 작성되지 않습니다. 반면, 결과 제목은 레코드 자체나 경로 이름에서 옵니다 — 그것들을 번역하는 것은 아직 연결되어 있지 않으며, 현재 페이지는 그 경로 이름을 인간화하여 표시합니다.
+      바는 구성 요소의 네 면에서 레이블을 읽으므로, 어떤 자리 표시자도 마크업에 작성되지 않습니다. 결과 제목은 기록 또는 라우트 이름에서 오며 — 번역하는 것은 아직 연결되어 있지 않으며, 오늘 페이지는 인간화된 라우트 이름을 표시합니다.
 
 nl:
   page_title: Zoeken
-  document_title: "Één zoekopdracht over pagina's en records"
+  document_title: "Een zoektocht door pagina's en registraties"
   page_description: "Eén zoekveld voor elk soort resultaat — pagina's uit de router, records uit de entiteiten — elke provider geregistreerd door één interface te implementeren."
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: 'Probeer het'
+    title: Proberen
     body: |
-      Één veld, elke soort resultaat. Pagina namen komen van de router en hebben geen verklaring nodig; records komen van de entiteiten die het onderstaande attribuut dragen. Elk resultaat geeft aan waar het naartoe gaat, dus de balk hoeft niets te beslissen over wat een klik betekent.
+      Eén veld, alle soorten resultaten. Pagina's komen van de router en worden nergens gedeclareerd; registraties komen van de entiteiten die het onderstaande attribuut hebben. Elk resultaat heeft zijn bestemming, dus de balk hoeft niets te beslissen over wat een klik betekent.
   providers:
     title: Leveranciers
     body: |
-      Een leverancier is één familie van vindbare dingen. Het implementeren van de interface is de hele registratie — autoconfiguratie tagt het, zodat een leverancier geschreven in een applicatie zich bij de zoekopdracht voegt door te bestaan. Dit zijn degenen die hier antwoorden, door de naam waarmee een query zich beperkt.
+      Een leverancier is een familie van vindbare dingen. Het implementeren van de interface is genoeg om deze te registreren — de zelfconfiguratie markeert het, dus een leverancier die in een applicatie is geschreven, voegt zich bij de zoekopdracht door te bestaan. Dit zijn degenen die hier reageren, onder de naam waarmee een verzoek kan worden ingeperkt.
   entities:
-    title: 'Doorzoekbare entiteiten'
+    title: 'Zoekbare entiteiten'
     body: |
-      De klasse zegt dat een entiteit vindbaar is; haar eigenschappen zeggen waar dat op is, elk met zijn soort — een titel is leesbaar, een bedrag is een getal, een adres is geheel of niets — en de soort beslist zowel de SQL als de punten. Zes van de zeven scoringfuncties van de legacy waren die lijst in vermomming. De zevende redeneerde, en die noemt een scoringklasse; de entiteit wiens antwoord afhankelijk is van wie vraagt, voegt provider: true toe en krijgt een eigen provider.
-    empty: 'Geen entiteit verklaart het attribuut in deze applicatie nog — pagina resultaten werken nog steeds.'
+      De klasse zegt dat een entiteit zoekbaar is; de eigenschappen zeggen waarover, elk met zijn aard — een titel is leesbaar, een bedrag is een cijfer, een adres is geheel of niets — en de aard bepaalt de SQL zoals de punten. Zes van de zeven scorefuncties van de legacy waren deze verklede lijst. De zevende redeneerde, en die noemt een klasse van scoring; de entiteit waarvan het antwoord afhangt van wie vraagt, voegt provider: true toe en krijgt zijn eigen leverancier.
+    empty: 'Geen enkele entiteit draagt nog het attribuut in deze applicatie — de paginaresultaten werken desalniettemin.'
     fields: Velden
-    scoring: 'Beoordeeld door'
+    scoring: 'Gescoord door'
     contexts: Contexten
-    own_provider: 'Geleverd door een eigen provider.'
+    own_provider: 'Geleverd door een toegewijde leverancier.'
   api:
     title: 'De API'
     body: |
-      Een resultaat is een entiteit, dus zijn endpoint is de verzameling van die entiteit en niets anders. De TypeScript-repository die is gegenereerd vanuit dezelfde PHP-klasse roept het aan zonder te worden verteld waar het is — wat het veld hierboven gebruikt.
+      Een resultaat is een entiteit, dus zijn endpoint is de verzameling van deze entiteit en niets anders. De TypeScript-repository die vanuit dezelfde PHP-klasse is gegenereerd, roept deze aan zonder dat we hem vertellen waar hij is — dat is wat het bovenstaande veld gebruikt.
     query: Queryparameters
-    query_search: 'Wat er wordt gezocht. Een lege zoekopdracht geeft niets terug in plaats van alles.'
-    query_context: 'Waar de zoekopdracht vandaan komt, wat bepaalt wat het kan antwoorden. Verzonden contexten :'
-    query_length: 'Hoeveel resultaten. Afwezig, de bundelconfiguratie beslist.'
+    query_search: 'Wat we zoeken. Een lege query levert niets op, en niet alles.'
+    query_context: 'Waarvandaan de zoekopdracht wordt gedaan, wat bepaalt wat het kan beantwoorden. Geleverde contexten:'
+    query_length: 'Hoeveel resultaten. Afwezig, de configuratie van de bundel beslist.'
   translations:
     title: Vertalingen
     body: |
-      De balk leest zijn eigen labels van de vier zijden van de component, dus een placeholder wordt nooit in markup geschreven. Resultaat titels komen daarentegen van het record zelf of van de route naam — het vertalen daarvan is nog niet verbonden, en een pagina toont momenteel zijn route naam gehumaniseerd.
+      De balk leest zijn labels in de vier zijden van de component, dus geen enkele placeholder wordt in de markup geschreven. De titels van resultaten komen van de registratie of de naam van de route — ze vertalen is nog niet aangesloten, en een pagina toont vandaag zijn gehumaniseerde routenaam.
 
 pl:
-  page_title: Szukaj
-  document_title: 'Jedno wyszukiwanie w stronach i rekordach'
+  page_title: Wyszukiwanie
+  document_title: 'Wyszukiwanie w stronach i rekordach'
   page_description: 'Jedno pole wyszukiwania dla każdego rodzaju wyników — strony z routera, rekordy z encji — każdy dostawca rejestrowany przez implementację jednego interfejsu.'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: Wypróbuj
+    title: Spróbuj
     body: |
-      Jedno pole, każdy rodzaj wyniku. Nazwy stron pochodzą z routera i nie wymagają deklaracji; rekordy pochodzą z encji posiadających atrybut poniżej. Każdy wynik zawiera informacje, gdzie prowadzi, więc pasek nie ma nic do zdecydowania, co oznacza kliknięcie.
+      Jedno pole, wszystkie rodzaje wyników. Strony pochodzą z routera i nie są nigdzie zadeklarowane; rekordy pochodzą z encji, które mają atrybut poniżej. Każdy wynik ma swoje miejsce docelowe, więc pasek nie musi decydować, co kliknięcie oznacza.
   providers:
     title: Dostawcy
     body: |
-      Dostawca to jedna rodzina rzeczy, które można znaleźć. Implementacja interfejsu to cała rejestracja — autokonfiguracja oznacza to, więc dostawca napisany w aplikacji dołącza do wyszukiwania poprzez istnienie. To są ci, którzy odpowiadają tutaj, według nazwy, do której ogranicza się zapytanie.
+      Dostawca to rodzina rzeczy, które można znaleźć. Wystarczy wdrożyć interfejs, aby go zarejestrować — automatyczna konfiguracja go oznacza, więc dostawca napisany w aplikacji dołącza do wyszukiwania, istniejąc. Oto ci, którzy odpowiadają tutaj, pod nazwą, według której zapytanie może być ograniczone.
   entities:
     title: 'Wyszukiwalne encje'
     body: |
-      Klasa wskazuje, że encja jest znajdowana; jej właściwości mówią, na co, każda z ich rodzaju — tytuł jest odczytywany, ilość to liczba, adres jest pełny lub żaden — a rodzaj decyduje zarówno o SQL, jak i o punktach. Sześć z siedmiu funkcji punktacji dziedzictwa to ta lista w przebraniu. Siódma myślała, a ta jedna nazywa klasę punktacji; encja, której odpowiedź zależy od tego, kto pyta, dodaje provider: true i otrzymuje swojego dostawcę.
-    empty: 'Żadna encja jeszcze nie deklaruje atrybutu w tej aplikacji — wyniki strony wciąż działają.'
+      Klasa mówi, że encja jest wyszukiwalna; jej właściwości mówią, na co, każda ze swoją naturą — tytuł jest tekstem, kwota to liczba, adres to całość lub nic — a natura decyduje o SQL jak o punktach. Sześć z siedmiu funkcji wyniku w starszej wersji było tą listą w przebraniu. Siódma rozważała, a ta nazywa klasę punktacji; encja, której odpowiedź zależy od tego, kto pyta, dodaje provider: true i otrzymuje swojego własnego dostawcę.
+    empty: 'Żadna encja jeszcze nie ma atrybutu w tej aplikacji — wyniki stron działają mimo to.'
     fields: Pola
     scoring: 'Punktowane przez'
     contexts: Konteksty
-    own_provider: 'Obsługiwane przez własnego dostawcę.'
+    own_provider: 'Obsługiwane przez dedykowanego dostawcę.'
   api:
     title: API
     body: |
-      Wynik to encja, więc jej punkt końcowy to kolekcja tej encji i nic więcej. Repozytorium TypeScript wygenerowane z tej samej klasy PHP wywołuje to bez wskazywania, gdzie się znajduje — co jest tym, co wykorzystuje pole powyżej.
+      Wynik to encja, więc jej punkt końcowy to kolekcja tej encji i nic więcej. Repozytorium TypeScript generowane z tej samej klasy PHP nazywa ją bez informowania, gdzie się znajduje — tak działa pole powyżej.
     query: 'Parametry zapytania'
-    query_search: 'Czego się szuka. Puste zapytanie nie odpowiada niczemu zamiast wszystkiemu.'
-    query_context: 'Z jakiego miejsca jest przeprowadzane wyszukiwanie, co decyduje, na co może odpowiedzieć. Wysłane konteksty :'
-    query_length: 'Ile wyników. Nieobecne, konfiguracja pakietu decyduje.'
+    query_search: 'Czego szukamy. Puste zapytanie nie zwraca nic, a nie wszystko.'
+    query_context: 'Skąd dokonuje się wyszukiwania, co decyduje o tym, co może odpowiedzieć. Dostarczone konteksty:'
+    query_length: 'Ile wyników. Jeśli brak, konfiguracja pakietu decyduje.'
   translations:
     title: Tłumaczenia
     body: |
-      Pasek odczytuje swoje etykiety z czterech stron komponentu, więc placeholder nigdy nie jest zapisany w markupie. Tytuły wyników, z drugiej strony, pochodzą z samego rekordu lub z nazwy trasy — tłumaczenie tych nie jest jeszcze podłączone, a strona obecnie pokazuje swoją nazwę trasy w zrozumiałej formie.
+      Pasek odczytuje swoje etykiety z czterech stron komponentu, więc żaden placeholder nie jest pisany w markupie. Tytuły wyników pochodzą z rekordu lub nazwy trasy — ich tłumaczenie nie jest jeszcze podłączone, a strona dzisiaj wyświetla swoją zhumanizowaną nazwę trasy.
 
 pt_BR:
-  page_title: Pesquisar
-  document_title: 'Uma busca em páginas e registros'
+  page_title: Pesquisa
+  document_title: 'Uma pesquisa através das páginas e dos registros'
   page_description: 'Um único campo de busca para todo tipo de resultado — páginas do roteador, registros das entidades — cada provedor registrado ao implementar uma interface.'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: Experimente
+    title: Tentar
     body: |
-      Um campo, todo tipo de resultado. Os nomes das páginas vêm do roteador e não precisam de declaração; os registros vêm das entidades que carregam o atributo abaixo. Cada resultado indica para onde vai, então a barra não tem nada a decidir sobre o que um clique significa.
+      Um único campo, todos os tipos de resultado. As páginas vêm do roteador e não se declaram em nenhum lugar; os registros vêm das entidades que possuem o atributo mais abaixo. Cada resultado tem seu destino, então a barra não precisa decidir o que um clique significa.
   providers:
-    title: Provedores
+    title: Fornecedores
     body: |
-      Um provedor é uma família de coisas que podem ser encontradas. Implementar a interface é todo o registro — a autoconfiguração o marca, então um provedor escrito em um aplicativo se junta à busca por existir. Estes são os que respondem aqui, pelo nome que uma consulta se restringe.
+      Um fornecedor é uma família de coisas encontráveis. Implementar a interface é suficiente para registrá-lo — a autoconfiguração o marca, então um fornecedor escrito em um aplicativo se junta à pesquisa ao existir. Aqui estão os que respondem aqui, sob o nome pelo qual uma consulta pode ser restrita.
   entities:
     title: 'Entidades pesquisáveis'
     body: |
-      A classe diz que uma entidade é encontrável; suas propriedades dizem sobre o que, cada uma com seu tipo — um título é lido, uma quantidade é um número, um endereço é inteiro ou nada — e o tipo decide tanto o SQL quanto os pontos. Seis das sete funções de pontuação do legado eram aquela lista disfarçada. A sétima raciocinava, e essa nomeia uma classe de pontuação; a entidade cuja resposta depende de quem está perguntando adiciona provider: true e obtém um provedor próprio.
-    empty: 'Nenhuma entidade declara o atributo neste aplicativo ainda — os resultados da página ainda funcionam.'
+      A classe diz que uma entidade é pesquisável; suas propriedades dizem sobre o que, cada uma com sua natureza — um título é legível, um montante é um número, um endereço é inteiro ou nada — e a natureza decide o SQL como pontos. Seis das sete funções de pontuação do legado eram essa lista disfarçada. A sétima raciocinava, e essa nomeia uma classe de pontuação; a entidade cuja resposta depende de quem pergunta adiciona provider: true e obtém seu próprio fornecedor.
+    empty: 'Nenhuma entidade ainda possui o atributo neste aplicativo — os resultados das páginas funcionam mesmo assim.'
     fields: Campos
     scoring: 'Pontuado por'
     contexts: Contextos
-    own_provider: 'Servido por um provedor próprio.'
+    own_provider: 'Atendido por um fornecedor dedicado.'
   api:
     title: 'A API'
     body: |
-      Um resultado é uma entidade, então seu endpoint é a coleção dessa entidade e nada mais. O repositório TypeScript gerado a partir da mesma classe PHP a chama sem ser informado de onde está — que é o que o campo acima utiliza.
-    query: 'Parâmetros da consulta'
-    query_search: 'O que está sendo procurado. Uma consulta vazia não responde nada ao invés de tudo.'
-    query_context: 'De onde a busca é feita, o que decide o que pode responder. Contextos enviados:'
+      Um resultado é uma entidade, então seu endpoint é a coleção dessa entidade e nada mais. O repositório TypeScript gerado a partir da mesma classe PHP a chama sem que precise dizer onde está — é isso que utiliza o campo acima.
+    query: 'Parâmetros de consulta'
+    query_search: 'O que estamos procurando. Uma consulta vazia não retorna nada, e não tudo.'
+    query_context: 'De onde a pesquisa é feita, o que decide o que pode responder. Contextos fornecidos:'
     query_length: 'Quantos resultados. Ausente, a configuração do pacote decide.'
   translations:
     title: Traduções
     body: |
-      A barra lê seus próprios rótulos das quatro faces do componente, então um espaço reservado nunca é escrito em marcação. Os títulos dos resultados, por outro lado, vêm do próprio registro ou do nome da rota — traduzir esses ainda não está configurado, e uma página atualmente exibe seu nome de rota humanizado.
+      A barra lê seus rótulos nas quatro faces do componente, então nenhum placeholder é escrito no markup. Os títulos dos resultados vêm do registro ou do nome da rota — traduzir não está ainda configurado, e uma página exibe hoje seu nome de rota humanizado.
 
 ru:
   page_title: Поиск
@@ -621,201 +621,202 @@ ru:
   try:
     title: Попробовать
     body: |
-      Одно поле, все виды результатов. Названия страниц берутся из маршрутизатора и не требуют объявления; записи приходят от сущностей, имеющих атрибут ниже. Каждый результат содержит информацию о том, куда он ведет, так что панель не должна решать, что означает клик.
+      Одно поле, все виды результатов. Страницы приходят от роутера и нигде не объявляются; записи приходят от сущностей, которые имеют атрибут ниже. Каждый результат имеет свое назначение, поэтому панель не должна решать, что означает клик.
   providers:
     title: Поставщики
     body: |
-      Поставщик — это одна семья находящихся вещей. Реализация интерфейса — это вся регистрация — автоконфигурация помечает это, так что поставщик, написанный в приложении, присоединяется к поиску, просто существуя. Это те, кто отвечает здесь, по имени, к которому ограничивается запрос.
+      Поставщик — это семья находящихся объектов. Достаточно реализовать интерфейс, чтобы зарегистрировать его — автоконфигурация добавляет тег, поэтому поставщик, написанный в приложении, присоединяется к поиску, существуя. Вот те, кто отвечает здесь, под именем, по которому можно ограничить запрос.
   entities:
-    title: 'Ищущиеся сущности'
+    title: 'Иск searchable сущности'
     body: |
-      Класс говорит, что сущность доступна для поиска; её свойства указывают, по каким критериям, каждое со своим типом — заголовок читается, сумма — это число, адрес — или полное значение, или ничего — и тип определяет как SQL, так и баллы. Шесть из семи функций оценки наследия были этим списком в маскировке. Седьмая обосновывала, и она именует класс оценки; сущность, ответ которой зависит от того, кто спрашивает, добавляет provider: true и получает собственного поставщика.
-    empty: 'В этом приложении пока ни одна сущность не объявляет атрибут — результаты страницы все еще работают.'
+      Класс говорит, что сущность является искомой; ее свойства говорят, по чему, каждое со своей природой — заголовок читается, сумма является числом, адрес полный или отсутствует — и природа определяет SQL как точки. Шесть из семи функций оценки наследия были этим списком в маскировке. Седьмая рассуждала, и она называет класс оценки; сущность, ответ которой зависит от того, кто запрашивает, добавляет provider: true и получает своего собственного поставщика.
+    empty: 'В этом приложении еще нет сущностей с указанным атрибутом — результаты страниц все равно работают.'
     fields: Поля
-    scoring: 'Оценка по'
+    scoring: 'Оценено по'
     contexts: Контексты
-    own_provider: 'Обслуживается собственным поставщиком.'
+    own_provider: 'Обслуживается специальным поставщиком.'
   api:
     title: API
     body: |
-      Результат — это сущность, так что её конечная точка — это коллекция этой сущности и ничего больше. Репозиторий TypeScript, созданный из того же класса PHP, вызывает его, не будучи сказанным, где он находится — именно это поле выше и использует.
+      Результат — это сущность, поэтому ее конечная точка — это коллекция этой сущности и ничего больше. Репозиторий TypeScript, созданный из того же класса PHP, называет его, не указывая, где он находится — именно это использует вышеуказанное поле.
     query: 'Параметры запроса'
-    query_search: 'Что ищется. Пустой запрос не дает ответа, а не все.'
-    query_context: 'Откуда производится поиск, что определяет, что он может ответить. Доставленные контексты:'
-    query_length: 'Сколько результатов. При отсутствии этого, конфигурация пакета решает.'
+    query_search: 'То, что мы ищем. Пустой запрос ничего не возвращает, и не все.'
+    query_context: 'Откуда производится поиск, что решает, на что он может ответить. Доставленные контексты:'
+    query_length: 'Сколько результатов. Если отсутствует, конфигурация пакета решает.'
   translations:
     title: Переводы
     body: |
-      Панель считывает свои собственные метки с четырех сторон компонента, так что заполнители никогда не пишутся в разметке. Заголовки результатов, с другой стороны, приходят из самой записи или из имени маршрута — перевод этих еще не настроен, и страница в настоящее время показывает своё имя маршрута в человекочитаемом виде.
+      Панель читает свои метки на четырех сторонах компонента, поэтому ни один плейсхолдер не записывается в разметку. Заголовки результатов приходят из записи или имени маршрута — переводить их еще не настроено, и страница сегодня отображает свое гуманизированное имя маршрута.
 
 th:
   page_title: ค้นหา
-  document_title: ค้นหาหนึ่งครั้งในหลายหน้าและบันทึก
+  document_title: การค้นหาผ่านหน้าและบันทึก
   page_description: 'ช่องค้นหาเดียวสำหรับผลลัพธ์ทุกประเภท — หน้าจากเราเตอร์ ระเบียนจากเอนทิตี — ผู้ให้บริการแต่ละรายลงทะเบียนด้วยการอิมพลีเมนต์อินเทอร์เฟซเดียว'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: ลองใช้งาน
+    title: ลอง
     body: |
-      ฟิลด์เดียว ผลลัพธ์ทุกประเภท ชื่อหน้ามาจากตัวกำหนดเส้นทางและไม่ต้องมีการประกาศ; บันทึกมาจากเอนทิตีที่มีแอตทริบิวต์ด้านล่าง ผลลัพธ์แต่ละรายการมีการระบุทิศทางที่จะไป ดังนั้นแถบจึงไม่ต้องตัดสินใจเกี่ยวกับความหมายของการคลิก
+      ช่องเดียว ทุกประเภทของผลลัพธ์ หน้าเว็บมาจากเราท์เตอร์และไม่ได้ประกาศที่ใดเลย; บันทึกมาจากเอนทิตีที่มีแอตทริบิวต์ด้านล่าง ทุกผลลัพธ์มีจุดหมายของมัน ดังนั้นแถบจึงไม่ต้องตัดสินใจเกี่ยวกับความหมายของการคลิก
   providers:
     title: ผู้ให้บริการ
     body: |
-      ผู้ให้บริการคือกลุ่มของสิ่งที่ค้นหาได้ การดำเนินการตามอินเทอร์เฟซคือการลงทะเบียนทั้งหมด — การตั้งค่าอัตโนมัติทำให้มันเกิดขึ้น ดังนั้นผู้ให้บริการที่เขียนในแอปพลิเคชันจึงเข้าร่วมการค้นหาโดยการมีอยู่ สิ่งเหล่านี้คือผู้ที่ตอบสนองที่นี่ โดยชื่อที่มีการจำกัดการค้นหาอยู่
+      ผู้ให้บริการคือกลุ่มของสิ่งที่สามารถค้นหาได้ การใช้งานอินเตอร์เฟสเพียงพอในการลงทะเบียน—การกำหนดค่าตนเองจะทำการแท็ก ดังนั้นผู้ให้บริการที่เขียนในแอปพลิเคชันจะเข้าร่วมการค้นหาโดยการมีอยู่ นี่คือผู้ที่ตอบสนองที่นี่ ภายใต้ชื่อที่สามารถใช้ในการจำกัดคำขอ
   entities:
     title: เอนทิตีที่ค้นหาได้
     body: |
-      คลาสบอกว่าเอนทิตีสามารถค้นหาได้; คุณสมบัติของมันบอกว่าบนสิ่งใด โดยแต่ละอย่างมีประเภทของมัน — ชื่ออ่านได้, จำนวนเป็นตัวเลข, ที่อยู่เป็นทั้งหมดหรือไม่มีเลย — และประเภทนั้นตัดสินทั้ง SQL และคะแนน หกในเจ็ดฟังก์ชันการให้คะแนนของมรดกคือรายการนั้นในคราบแอบแฝง สาเหตุที่เจ็ดคือการให้เหตุผล และอันนั้นชื่อว่าคลาสการให้คะแนน; เอนทิตีที่คำตอบขึ้นอยู่กับผู้ที่ถามจะเพิ่มผู้ให้บริการ: true และได้รับผู้ให้บริการของตนเอง
-    empty: 'ยังไม่มีเอนทิตีใดประกาศแอตทริบิวต์ในแอปพลิเคชันนี้ — ผลลัพธ์ของหน้ายังคงทำงานอยู่'
+      คลาสบอกว่าเอนทิตีสามารถค้นหาได้; คุณสมบัติของมันบอกว่าเกี่ยวกับอะไร แต่ละอย่างมีลักษณะเฉพาะ—ชื่ออ่านได้, จำนวนเป็นตัวเลข, ที่อยู่เป็นทั้งหมดหรือไม่มี—และลักษณะนั้นจะกำหนด SQL เช่นเดียวกับคะแนน หกในเจ็ดฟังก์ชันคะแนนของ legacy คือรายการที่มีเสื้อคลุม ฟังก์ชันที่เจ็ดมีเหตุผล และเรียกชั้นคะแนน; เอนทิตีที่คำตอบขึ้นอยู่กับผู้ที่ถามจะเพิ่ม provider: true และได้รับผู้ให้บริการของตัวเอง
+    empty: ยังไม่มีเอนทิตีใดที่มีแอตทริบิวต์ในแอปพลิเคชันนี้—ผลลัพธ์จากหน้าเว็บยังคงทำงานได้อยู่.
     fields: ฟิลด์
-    scoring: ให้คะแนนโดย
+    scoring: คะแนนโดย
     contexts: บริบท
-    own_provider: ให้บริการโดยผู้ให้บริการของตนเอง
+    own_provider: ให้บริการโดยผู้ให้บริการเฉพาะทาง.
   api:
     title: API
     body: |
-      ผลลัพธ์คือเอนทิตี ดังนั้นจุดสิ้นสุดของมันคือการรวบรวมเอนทิตีนั้นและไม่มีอะไรอื่น รีโพสิตอรี TypeScript ที่สร้างจากคลาส PHP เดียวกันเรียกมันโดยไม่ต้องบอกว่ามันอยู่ที่ไหน — ซึ่งคือสิ่งที่ฟิลด์ข้างบนใช้งานอยู่
-    query: พารามิเตอร์การค้นหา
-    query_search: 'สิ่งที่กำลังถูกค้นหา คำค้นหาที่ว่างเปล่าจะตอบกลับว่าไม่มีสิ่งใดมากกว่าทุกอย่าง'
-    query_context: 'ที่ที่การค้นหาถูกทำขึ้น ซึ่งตัดสินใจว่าสามารถตอบอะไรได้ ส่งบริบท:'
-    query_length: 'จำนวนผลลัพธ์ ถ้าไม่มีการกำหนด การกำหนดค่าชุดจะตัดสินใจ'
+      ผลลัพธ์คือเอนทิตี ดังนั้น endpoint ของมันคือคอลเลกชันของเอนทิตีนั้นและไม่มีอย่างอื่น รีโพสิโทรี TypeScript ที่สร้างจากคลาส PHP เดียวกันเรียกมันโดยไม่ต้องบอกว่ามันอยู่ที่ไหน—นี่คือสิ่งที่ใช้ฟิลด์ด้านบน
+    query: พารามิเตอร์คำขอ
+    query_search: 'สิ่งที่เราค้นหา คำขอว่างจะไม่ตอบอะไรเลย และไม่ใช่ทุกอย่าง'
+    query_context: 'จากที่การค้นหาถูกทำ ซึ่งตัดสินใจว่าสามารถตอบอะไรได้ บริบทที่ส่งมอบ:'
+    query_length: 'จำนวนผลลัพธ์ หากไม่มี การกำหนดค่าของแพ็คเกจจะตัดสินใจ.'
   translations:
     title: การแปล
-    body: 'แถบอ่านป้ายกำกับของมันเองจากสี่ด้านของส่วนประกอบ ดังนั้นค่าตัวอย่างจึงไม่เคยเขียนในมาร์กอัป ชื่อผลลัพธ์ในทางกลับกันมาจากบันทึกเองหรือจากชื่อเส้นทาง — การแปลเหล่านั้นยังไม่ได้เชื่อมโยง และหน้านี้แสดงชื่อเส้นทางในรูปแบบที่เข้าใจได้'
+    body: 'แถบอ่านป้ายชื่อของมันในสี่ด้านของคอมโพเนนต์ ดังนั้นไม่มี placeholder ใดถูกเขียนลงใน markup ชื่อผลลัพธ์มาจากบันทึกหรือชื่อเส้นทาง—การแปลยังไม่ได้ถูกตั้งค่า และหน้าจะแสดงชื่อเส้นทางที่เป็นมนุษย์ในวันนี้.'
 
 tr:
-  page_title: Ara
-  document_title: 'Sayfalar ve kayıtlar arasında tek arama'
+  page_title: Araştırma
+  document_title: 'Sayfalar ve kayıtlar arasında bir araştırma'
   page_description: 'Her tür sonuç için tek bir arama alanı — yönlendiriciden sayfalar, varlıklardan kayıtlar — her sağlayıcı tek bir arayüzü uygulayarak kaydolur.'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: Deneyin
+    title: Dene
     body: |
-      Bir alan, her türlü sonuç. Sayfa isimleri yönlendiriciden gelir ve beyan edilmesine gerek yoktur; kayıtlar ise aşağıdaki niteliği taşıyan varlıklardan gelir. Her sonuç nereye gideceğini taşır, bu nedenle çubuğun bir tıklamanın ne anlama geldiği konusunda karar vermesi gerekmez.
+      Tek bir alan, tüm sonuç türleri. Sayfalar yönlendiriciden gelir ve hiçbir yerde beyan edilmez; kayıtlar, daha aşağıda belirtilen niteliğe sahip varlıklardan gelir. Her sonuç kendi hedefini taşır, bu yüzden çubuk bir tıklamanın ne anlama geldiğini belirlemek zorunda değildir.
   providers:
     title: Sağlayıcılar
     body: |
-      Bir sağlayıcı, bulunabilir nesnelerin bir ailesidir. Arayüzü uygulamak, tüm kayıttır — otomatik yapılandırma bunu etiketler, böylece bir uygulamada yazılmış bir sağlayıcı var olarak aramaya katılır. Bunlar, bir sorgunun kendini kısıtladığı isimle burada yanıt verenlerdir.
+      Bir sağlayıcı, bulunabilir şeylerin bir ailesidir. Arayüzü uygulamak, onu kaydetmek için yeterlidir — otomatik yapılandırma onu etiketler, bu nedenle bir uygulamada yazılan bir sağlayıcı var olarak aramaya katılır. Burada yanıt verenler, bir isteğin kısıtlanabileceği ad altında listelenmiştir.
   entities:
     title: 'Aranabilir varlıklar'
     body: |
-      Sınıf, bir varlığın bulunabilir olduğunu söyler; özellikleri ise neye dair olduğunu belirtir, her biri kendi türüyle — bir başlık okunur, bir miktar bir rakamdır, bir adres bütündür ya da hiçtir — ve tür hem SQL'i hem de puanları belirler. Mirasın yedi puanlama fonksiyonundan altısı, o listedir gizli olarak. Yedincisi akıl yürüttü ve o bir puanlama sınıfı adlandırır; cevabı soran kişiye bağlı olan varlık, provider: true ekler ve kendi sağlayıcısını alır.
-    empty: 'Bu uygulamada henüz niteliği beyan eden bir varlık yok — sayfa sonuçları yine de çalışır.'
+      Sınıf, bir varlığın aranabilir olduğunu söyler; özellikleri, her biri kendi niteliği ile ne üzerinde olduğunu belirtir — bir başlık okunur, bir miktar bir sayıdır, bir adres tam ya da yoktur — ve nitelik, SQL'yi ve puanları belirler. Mirasın yedi puanlama fonksiyonunun altısı bu gizlenmiş listedeydi. Yedinci ise mantık yürütüyordu ve o, bir puanlama sınıfını adlandırıyordu; cevabı kimin sorduğuna bağlı olan varlık, provider: true ekler ve kendi sağlayıcısını alır.
+    empty: 'Bu uygulamada henüz bu niteliği taşıyan hiç varlık yok — sayfa sonuçları yine de çalışır.'
     fields: Alanlar
     scoring: 'Puanlama ile'
     contexts: Bağlamlar
-    own_provider: 'Kendi sağlayıcısı tarafından sunuluyor.'
+    own_provider: 'Özel bir sağlayıcı tarafından sunuluyor.'
   api:
     title: API
     body: |
-      Bir sonuç bir varlıktır, dolayısıyla uç noktası o varlığın koleksiyonudur ve başka bir şey değildir. Aynı PHP sınıfından oluşturulan TypeScript deposu, nerede olduğunu söylenmeden çağırır — bu, yukarıdaki alanın kullandığı şeydir.
+      Bir sonuç bir varlıktır, bu nedenle son noktası bu varlığın koleksiyonudur ve başka bir şey değildir. Aynı PHP sınıfından üretilen TypeScript deposu, nerede olduğunu söylemeden onu çağırır — bu, yukarıdaki alanın kullandığı şeydir.
     query: 'Sorgu parametreleri'
-    query_search: 'Ne arandığı. Boş bir sorgu, her şey yerine hiçbir şeye yanıt vermez.'
-    query_context: 'Aramanın yapıldığı yer, neye yanıt verebileceğini belirler. Gönderilen bağlamlar:'
-    query_length: 'Kaç tane sonuç. Yoksa, paket yapılandırması karar verir.'
+    query_search: 'Aradığımız şey. Boş bir sorgu hiçbir şey döndürmez, hepsini değil.'
+    query_context: 'Aramanın yapıldığı yer, ne yanıtlayabileceğini belirler. Sağlanan bağlamlar:'
+    query_length: 'Kaç sonuç. Yoksa, paket yapılandırması karar verir.'
   translations:
     title: Çeviriler
     body: |
-      Çubuk, bileşenin dört yüzünden kendi etiketlerini okur, bu nedenle bir yer tutucu asla işaretlemeye yazılmaz. Öte yandan, sonuç başlıkları kayıtın kendisinden veya rota adından gelir — bunların çevrilmesi henüz yapılandırılmamıştır ve bir sayfa şu anda rota adını insanlaştırılmış şekilde gösterir.
+      Çubuk, bileşenin dört yüzünde etiketlerini okur, bu nedenle herhangi bir yer tutucu işaretleme içinde yazılmaz. Sonuç başlıkları ise, kayıttan veya rota adından gelir — bunları çevirmek henüz yapılandırılmamıştır ve bir sayfa bugün insanlaştırılmış rota adını gösterir.
 
 ur:
-  page_title: 'تلاش کریں'
-  document_title: 'ایک تلاش صفحات اور ریکارڈز میں'
+  page_title: تلاش
+  document_title: 'صفحات اور ریکارڈز میں تلاش'
   page_description: 'ہر قسم کے نتیجے کے لیے ایک تلاش فیلڈ — راؤٹر سے صفحات، اینٹیٹیز سے ریکارڈز — ہر فراہم کنندہ ایک انٹرفیس نافذ کر کے رجسٹر ہوتا ہے۔'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: آزمائیں
+    title: 'کوشش کریں'
     body: |
-      ایک فیلڈ، ہر قسم کے نتائج۔ صفحے کے نام روٹر سے آتے ہیں اور ان کا اعلان کرنے کی ضرورت نہیں ہوتی؛ ریکارڈز ان اداروں سے آتے ہیں جو نیچے دی گئی خصوصیت کو رکھتی ہیں۔ ہر نتیجہ یہ بتاتا ہے کہ یہ کہاں جاتا ہے، لہذا بار کے پاس یہ فیصلہ کرنے کے لیے کچھ نہیں ہے کہ کلک کا کیا مطلب ہے۔
+      ایک ہی فیلڈ، تمام قسم کے نتائج۔ صفحات روٹر سے آتے ہیں اور کہیں بھی ظاہر نہیں ہوتے؛ ریکارڈز ان موجودات سے آتے ہیں جن میں نیچے دیا گیا خصوصیت ہے۔ ہر نتیجہ اپنی منزل رکھتا ہے، لہذا بار کو یہ فیصلہ کرنے کی ضرورت نہیں کہ کلک کا کیا مطلب ہے۔
   providers:
     title: 'مہیا کرنے والے'
     body: |
-      ایک مہیا کرنے والا قابل تلاش چیزوں کا ایک خاندان ہے۔ انٹرفیس کا نفاذ پورا اندراج ہے — خودکار تشکیل اس کی نشاندہی کرتی ہے، لہذا ایک ایپلیکیشن میں لکھا گیا مہیا کرنے والا موجود ہونے کی وجہ سے تلاش میں شامل ہوتا ہے۔ یہ وہ ہیں جو یہاں جواب دے رہے ہیں، جس نام کے تحت ایک درخواست خود کو محدود کرتی ہے۔
+      ایک مہیا کرنے والا وہ چیزوں کا خاندان ہے جو تلاش کی جا سکتی ہیں۔ انٹرفیس کو لاگو کرنا اسے درج کرنے کے لیے کافی ہے — خودکار کنفیگریشن اسے ٹیگ کرتا ہے، لہذا ایک مہیا کرنے والا جو کسی ایپلیکیشن میں لکھا گیا ہے، موجود ہو کر تلاش میں شامل ہو جاتا ہے۔ یہاں وہ ہیں جو اس کا جواب دیتے ہیں، اس نام کے تحت جس کے ذریعے ایک درخواست کو محدود کیا جا سکتا ہے۔
   entities:
-    title: 'قابل تلاش ادارے'
+    title: 'تلاش کی جا سکنے والی موجودات'
     body: |
-      کلاس کہتا ہے کہ ایک ادارہ قابل تلاش ہے؛ اس کی خصوصیات یہ بتاتی ہیں کہ یہ کس چیز پر ہے، ہر ایک اپنی نوعیت کے ساتھ — ایک عنوان پڑھا جاتا ہے، ایک مقدار ایک عدد ہے، ایک پتہ مکمل یا کچھ نہیں ہے — اور نوعیت دونوں SQL اور پوائنٹس کا فیصلہ کرتی ہے۔ وراثت کے سات میں سے چھ اس فہرست میں پوشیدہ تھے۔ ساتواں دلیل دی گئی، اور وہ ایک اسکورنگ کلاس کا نام دیتا ہے؛ وہ ادارہ جس کا جواب اس بات پر منحصر ہوتا ہے کہ کون پوچھ رہا ہے، مہیا کرنے والے میں: درست شامل کرتا ہے اور اپنے لیے ایک مہیا کرنے والا حاصل کرتا ہے۔
-    empty: 'اس ایپلیکیشن میں ابھی تک کوئی ادارہ اس خصوصیت کا اعلان نہیں کرتا — صفحے کے نتائج اب بھی کام کرتے ہیں۔'
+      کلاس کہتی ہے کہ ایک موجودہ تلاش کی جا سکتی ہے؛ اس کی خصوصیات بتاتی ہیں کہ کس پر، ہر ایک اپنی نوعیت کے ساتھ — ایک عنوان پڑھا جاتا ہے، ایک رقم ایک عدد ہے، ایک پتہ مکمل یا کچھ نہیں ہوتا — اور نوعیت SQL کی طرح نکات کا فیصلہ کرتی ہے۔ وراثت کی سات میں سے چھ اس فہرست میں ملبوس تھیں۔ ساتویں نے سوچا، اور وہ ایک اسکورنگ کی کلاس کو نام دیتی ہے؛ وہ موجودہ جس کا جواب اس بات پر منحصر ہے کہ کون پوچھتا ہے، provider: true کو شامل کرتی ہے اور اپنا مہیا کرنے والا حاصل کرتی ہے۔
+    empty: 'اس ایپلیکیشن میں ابھی تک کوئی موجودہ اس خصوصیت کو نہیں رکھتا — صفحات کے نتائج پھر بھی کام کرتے ہیں۔'
     fields: فیلڈز
-    scoring: 'اسکور کے لحاظ سے'
-    contexts: 'سیاق و سباق'
-    own_provider: 'اپنے مہیا کرنے والے کی خدمت میں۔'
+    scoring: 'اسکور کیا گیا'
+    contexts: تناظر
+    own_provider: 'ایک مخصوص مہیا کرنے والے کے ذریعے فراہم کردہ۔'
   api:
     title: API
     body: |
-      ایک نتیجہ ایک ادارہ ہے، لہذا اس کا اینڈپوائنٹ اس ادارے کا مجموعہ ہے اور کچھ نہیں۔ اسی PHP کلاس سے تیار کردہ TypeScript ذخیرہ اسے بتائے بغیر بلا کہ وہ کہاں ہے، بلا لیتا ہے — جو کہ اوپر والا فیلڈ استعمال کرتا ہے۔
-    query: 'تلاش کے پیرامیٹرز'
-    query_search: 'کیا تلاش کیا جا رہا ہے۔ ایک خالی درخواست کچھ نہیں جواب دیتی بلکہ سب کچھ۔'
-    query_context: 'کہاں سے تلاش کی جا رہی ہے، جو یہ فیصلہ کرتی ہے کہ یہ کیا جواب دے سکتی ہے۔ بھیجے گئے سیاق و سباق :'
-    query_length: 'کتنے نتائج۔ غیر موجود، پیکج کی تشکیل فیصلہ کرتی ہے۔'
+      ایک نتیجہ ایک موجودہ ہے، لہذا اس کا اینڈپوائنٹ اس موجودہ کا مجموعہ ہے اور کچھ اور نہیں۔ وہ TypeScript ریپوزٹری جو اسی PHP کلاس سے تیار کی گئی ہے، اسے بغیر بتائے کہ وہ کہاں ہے، بلا کرتی ہے — یہ اوپر دیے گئے فیلڈ کو استعمال کرتا ہے۔
+    query: 'درخواست کے پیرامیٹرز'
+    query_search: 'ہم کیا تلاش کر رہے ہیں۔ ایک خالی درخواست کچھ جواب نہیں دیتی، اور نہ ہی سب کچھ۔'
+    query_context: 'تلاش کہاں سے کی جا رہی ہے، جو یہ فیصلہ کرتی ہے کہ یہ کیا جواب دے سکتی ہے۔ فراہم کردہ تناظر:'
+    query_length: 'کتنے نتائج۔ غائب ہونے پر، بنڈل کی ترتیب فیصلہ کرتی ہے۔'
   translations:
     title: ترجمے
     body: |
-      بار اپنے لیبلز کو جزو کے چار چہروں سے پڑھتا ہے، لہذا ایک پلیس ہولڈر کبھی بھی نشان زد نہیں ہوتا۔ دوسری طرف، نتیجہ کے عنوانات ریکارڈ سے خود یا روٹ کے نام سے آتے ہیں — ان کا ترجمہ ابھی تک ترتیب نہیں دیا گیا ہے، اور ایک صفحہ فی الحال اپنے روٹ کے نام کو انسانی شکل میں دکھاتا ہے۔
+      بار اپنے لیبلز کو کمپوننٹ کے چاروں اطراف میں پڑھتی ہے، لہذا کوئی پلیس ہولڈر مارک اپ میں نہیں لکھا جاتا۔ نتائج کے عنوانات، وہ ریکارڈ سے یا راستے کے نام سے آتے ہیں — انہیں ترجمہ کرنا ابھی تک کیبل نہیں کیا گیا، اور آج ایک صف اپنا انسانی نام دکھاتی ہے۔
 
 vi:
   page_title: 'Tìm kiếm'
-  document_title: 'Tìm kiếm trên tất cả các trang và hồ sơ'
+  document_title: 'Một tìm kiếm qua các trang và các bản ghi'
   page_description: 'Một ô tìm kiếm cho mọi loại kết quả — trang từ bộ định tuyến, bản ghi từ thực thể — mỗi nhà cung cấp được đăng ký bằng cách triển khai một interface.'
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: 'Thử ngay'
+    title: Thử
     body: |
-      Một trường, mọi loại kết quả. Tên trang xuất phát từ bộ định tuyến và không cần khai báo; các bản ghi đến từ các thực thể mang thuộc tính bên dưới. Mỗi kết quả đều có nơi đến của nó, vì vậy thanh tìm kiếm không cần quyết định về ý nghĩa của mỗi cú nhấp chuột.
+      Một trường duy nhất, tất cả các loại kết quả. Các trang đến từ bộ định tuyến và không được khai báo ở đâu cả; các bản ghi đến từ các thực thể mang thuộc tính phía dưới. Mỗi kết quả đều có đích đến của nó, vì vậy thanh công cụ không phải quyết định xem một cú nhấp chuột có nghĩa là gì.
   providers:
     title: 'Nhà cung cấp'
     body: |
-      Một nhà cung cấp là một nhóm những thứ có thể tìm thấy. Việc triển khai giao diện là toàn bộ quá trình đăng ký — tự cấu hình đánh dấu nó, vì vậy một nhà cung cấp được viết trong ứng dụng sẽ tham gia tìm kiếm bằng cách tồn tại. Đây là những cái trả lời ở đây, theo tên mà truy vấn giới hạn chính nó.
+      Một nhà cung cấp là một tập hợp các thứ có thể tìm thấy. Việc triển khai giao diện là đủ để đăng ký — tự động cấu hình gán thẻ, vì vậy một nhà cung cấp viết trong một ứng dụng gia nhập tìm kiếm bằng cách tồn tại. Đây là những nhà cung cấp có mặt ở đây, theo tên mà một yêu cầu có thể bị giới hạn.
   entities:
     title: 'Các thực thể có thể tìm kiếm'
     body: |
-      Lớp nói rằng một thực thể là có thể tìm thấy; các thuộc tính của nó cho biết về cái gì, mỗi thuộc tính có loại của nó — một tiêu đề được đọc, một số lượng là một con số, một địa chỉ là toàn bộ hoặc không có gì — và loại quyết định cả SQL và các điểm. Sáu trong bảy hàm tính điểm của di sản đã là danh sách đó trong hình thức giả. Lý do thứ bảy đã suy luận, và cái đó đặt tên cho một lớp tính điểm; thực thể mà câu trả lời của nó phụ thuộc vào ai đang hỏi thêm thuộc tính provider: true và có một nhà cung cấp riêng của nó.
-    empty: 'Chưa có thực thể nào khai báo thuộc tính trong ứng dụng này — kết quả trang vẫn hoạt động.'
+      Lớp nói rằng một thực thể là có thể tìm kiếm; các thuộc tính của nó cho biết về cái gì, mỗi cái với bản chất của nó — một tiêu đề được đọc, một số tiền là một con số, một địa chỉ là đầy đủ hoặc không có gì — và bản chất quyết định SQL như các điểm. Sáu trong bảy chức năng điểm của di sản là danh sách bị biến hình này. Chức năng thứ bảy có lý do, và cái đó định danh một lớp điểm; thực thể mà câu trả lời của nó phụ thuộc vào ai yêu cầu thêm provider: true và có nhà cung cấp riêng của nó.
+    empty: 'Không có thực thể nào mang thuộc tính trong ứng dụng này — các kết quả từ trang vẫn hoạt động.'
     fields: 'Các trường'
-    scoring: 'Được tính điểm bởi'
+    scoring: 'Được chấm điểm bởi'
     contexts: 'Ngữ cảnh'
     own_provider: 'Được phục vụ bởi một nhà cung cấp riêng.'
   api:
     title: API
     body: |
-      Một kết quả là một thực thể, vì vậy điểm cuối của nó là tập hợp của thực thể đó và không có gì khác. Kho lưu trữ TypeScript được tạo ra từ cùng một lớp PHP gọi nó mà không cần được chỉ định nơi nó ở — đó là điều mà trường phía trên sử dụng.
+      Một kết quả là một thực thể, vì vậy điểm cuối của nó là bộ sưu tập của thực thể này và không có gì khác. Kho lưu trữ TypeScript được tạo từ cùng một lớp PHP gọi nó mà không cần chỉ cho nó biết nó ở đâu — đó là điều mà trường ở trên sử dụng.
     query: 'Tham số truy vấn'
-    query_search: 'Điều gì đang được tìm kiếm. Một truy vấn trống không trả lời gì cả thay vì mọi thứ.'
-    query_context: 'Nơi mà tìm kiếm được thực hiện từ đó, điều này quyết định cái mà nó có thể trả lời. Các ngữ cảnh đã được gửi:'
-    query_length: 'Số lượng kết quả. Nếu không có, cấu hình gói sẽ quyết định.'
+    query_search: 'Những gì chúng ta đang tìm kiếm. Một truy vấn trống không trả về gì cả, và không phải tất cả.'
+    query_context: 'Nơi mà tìm kiếm được thực hiện, điều quyết định những gì nó có thể trả lời. Các ngữ cảnh được cung cấp:'
+    query_length: 'Số lượng kết quả. Nếu không có, cấu hình của gói sẽ quyết định.'
   translations:
     title: 'Dịch thuật'
-    body: 'Thanh tìm kiếm đọc nhãn riêng của nó từ bốn mặt của thành phần, vì vậy một giá trị giữ chỗ không bao giờ được viết trong markup. Ngược lại, tiêu đề kết quả xuất phát từ bản ghi chính nó hoặc từ tên tuyến đường — việc dịch những cái đó vẫn chưa được kết nối, và một trang hiện tại hiển thị tên tuyến đường theo cách dễ hiểu.'
+    body: 'Thanh công cụ đọc các nhãn của nó trong bốn mặt của thành phần, vì vậy không có chỗ giữ nào được viết trong markup. Các tiêu đề kết quả đến từ bản ghi hoặc tên đường — việc dịch chúng vẫn chưa được thiết lập, và một trang hiện hiển thị tên đường của nó theo cách dễ hiểu.'
 
 zh:
   page_title: 搜索
-  document_title: 跨页面和记录的一次搜索
+  document_title: 在页面和记录之间进行搜索
   page_description: 一个搜索框覆盖所有类型的结果——来自路由的页面、来自实体的记录——每个提供者只需实现一个接口即可注册。
   page_icon: 'ph:bold/magnifying-glass'
   try:
-    title: 试试
+    title: 尝试
     body: |
-      一个字段，各种结果。页面名称来自路由器，无需声明；记录来自承载以下属性的实体。每个结果都携带去往的地方，因此搜索栏无需决定点击的含义。
+      一个字段，所有类型的结果。页面来自路由器，不在任何地方声明；记录来自具有更低属性的实体。每个结果都有自己的目标，因此栏不会决定点击的含义。
   providers:
-    title: 提供者
+    title: 提供商
     body: |
-      提供者是一类可查找的事物。实现接口即为整个注册——自动配置标记它，因此在应用程序中编写的提供者通过存在加入搜索。这些是通过查询名称限制的回应。
+      提供商是一类可找到的事物。实现接口即可注册——自动配置为其打标签，因此在应用程序中编写的提供商通过存在加入搜索。以下是可以在此处响应的提供商，按请求可以限制的名称列出。
   entities:
     title: 可搜索的实体
     body: |
-      类表示一个实体是可查找的；它的属性说明了什么，每个属性都有其类型——标题是可读的，数量是数字，地址是完整或无——类型决定了SQL和分数。遗留的七个评分函数中有六个是伪装的列表。第七个是推理的，那个命名了评分类；其答案依赖于提问者的实体添加提供者: true，并获得自己的提供者。
-    empty: 此应用程序中尚无实体声明该属性——页面结果仍然有效。
+      类表明一个实体是可搜索的；其属性说明了搜索的内容，每个属性都有其类型——标题是可读的，金额是数字，地址是完整的或为空——类型决定SQL和点数。遗留系统的七个评分功能中有六个是这个伪装的列表。第七个是推理的，命名一个评分类；响应取决于请求者的实体添加provider: true并获得自己的提供商。
+    empty: 此应用程序中尚无实体携带该属性——页面结果仍然有效。
     fields: 字段
-    scoring: 评分依据
+    scoring: 评分方式
     contexts: 上下文
-    own_provider: 由自己的提供者提供。
+    own_provider: 由专用提供商提供服务。
   api:
     title: API
-    body: 结果是一个实体，因此其端点是该实体的集合，别无他物。根据相同PHP类生成的TypeScript库在未被告知其位置的情况下调用它——这就是上面字段所使用的。
+    body: |
+      结果是一个实体，因此其端点是该实体的集合而无其他。由同一PHP类生成的TypeScript存储库在没有告知其位置的情况下调用它——这就是上述字段所使用的内容。
     query: 查询参数
-    query_search: 正在查找的内容。空查询不会回答任何内容，而不是所有内容。
-    query_context: 搜索的来源，决定了它可能的回答。已提供的上下文：
-    query_length: 结果数量。缺失时，包配置决定。
+    query_search: 我们要搜索的内容。空查询不返回任何结果，而不是全部。
+    query_context: 搜索的来源，决定其可以响应的内容。提供的上下文：
+    query_length: 结果数量。缺失时，包的配置决定。
   translations:
     title: 翻译
     body: |
-      搜索栏从组件的四个面读取自己的标签，因此占位符从未在标记中书写。另一方面，结果标题来自记录本身或路由名称——翻译这些尚未连接，目前页面显示其人性化的路由名称。
+      该栏从组件的四个面读取其标签，因此没有占位符写入markup。结果标题来自记录或路由名称——翻译尚未连接，页面今天显示其人性化的路由名称。

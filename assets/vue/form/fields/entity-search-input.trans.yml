@@ -4,27 +4,27 @@ en:
   empty: 'Nothing here yet.'
 
 ar:
-  clear: 'Pick something else'
+  clear: 'اختر شيئًا آخر'
   remove: إزالة
   empty: 'لا شيء هنا بعد.'
 
 bn:
-  clear: 'অন্য কিছু বেছে নিন'
+  clear: 'অন্য কিছু নির্বাচন করুন'
   remove: সরান
   empty: 'এখনও কিছু নেই।'
 
 de:
-  clear: 'Wählen Sie etwas anderes'
+  clear: 'Etwas anderes wählen'
   remove: Entfernen
   empty: 'Noch nichts hier.'
 
 es:
-  clear: 'Pick something else'
+  clear: 'Elegir otra cosa'
   remove: Quitar
   empty: 'Todavía no hay nada.'
 
 fa:
-  clear: 'چیز دیگری انتخاب کنید'
+  clear: 'گزینه دیگری را انتخاب کنید'
   remove: حذف
   empty: 'هنوز چیزی اینجا نیست.'
 
@@ -44,12 +44,12 @@ he:
   empty: 'אין כאן עדיין כלום.'
 
 hi:
-  clear: 'Pick something else'
+  clear: 'कुछ और चुनें'
   remove: हटाएँ
   empty: 'यहाँ अभी कुछ नहीं है।'
 
 id:
-  clear: 'Pilih sesuatu yang lain'
+  clear: 'Pilih yang lain'
   remove: Hapus
   empty: 'Belum ada apa-apa di sini.'
 
@@ -59,9 +59,9 @@ it:
   empty: 'Ancora niente qui.'
 
 ja:
-  clear: 別のものを選んでください
+  clear: 別のものを選択
   remove: 削除
-  empty: 'まだ何もありません。'
+  empty: まだ何もありません。
 
 ko:
   clear: '다른 것을 선택하세요'
@@ -79,12 +79,12 @@ pl:
   empty: 'Jeszcze nic tu nie ma.'
 
 pt_BR:
-  clear: 'Escolha outra coisa'
+  clear: 'Escolher outra coisa'
   remove: Remover
   empty: 'Ainda não há nada aqui.'
 
 ru:
-  clear: 'Выберите что-то другое'
+  clear: 'Выбрать что-то другое'
   remove: Удалить
   empty: 'Здесь пока ничего нет.'
 
@@ -109,6 +109,6 @@ vi:
   empty: 'Chưa có gì ở đây.'
 
 zh:
-  clear: 'Pick something else'
+  clear: 选择其他选项
   remove: 移除
-  empty: '这里还没有任何内容。'
+  empty: 这里还没有任何内容。
