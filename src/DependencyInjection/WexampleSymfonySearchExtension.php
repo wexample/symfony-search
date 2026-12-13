@@ -37,6 +37,8 @@ class WexampleSymfonySearchExtension extends AbstractWexampleSymfonyExtension
 
     public const PARAMETER_EXCLUDED = 'wexample_symfony_search.excluded';
 
+    public const PARAMETER_ROUTES = 'wexample_symfony_search.routes';
+
     public function load(
         array $configs,
         ContainerBuilder $container
@@ -88,6 +90,11 @@ class WexampleSymfonySearchExtension extends AbstractWexampleSymfonyExtension
         $container->setParameter(
             self::PARAMETER_EXCLUDED,
             $config['excluded']
+        );
+
+        $container->setParameter(
+            self::PARAMETER_ROUTES,
+            $config['routes']
         );
     }
 }

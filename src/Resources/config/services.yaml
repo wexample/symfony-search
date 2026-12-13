@@ -18,6 +18,7 @@ services:
     Wexample\SymfonySearch\Service\SearchableRegistry:
         arguments:
             $excluded: '%wexample_symfony_search.excluded%'
+            $routes: '%wexample_symfony_search.routes%'
 
     Wexample\SymfonySearch\Service\SearchService:
         arguments:

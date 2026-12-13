@@ -228,10 +228,10 @@ class EntitySearchRunner
             );
         }
 
-        if ($searchable->route) {
+        if ($searchableEntity->getRoute()) {
             $result->setUrl(
                 $this->urlGenerator->generate(
-                    $searchable->route,
+                    $searchableEntity->getRoute(),
                     ['id' => (string) $entity->getId()]
                 )
             );

@@ -44,13 +44,16 @@ class SearchableRegistry
     private ?array $entities = null;
 
     /**
-     * @param list<class-string> $excluded the entities this application leaves
-     *                                     out, findable as their package declared
-     *                                     them or not (`excluded`)
+     * @param list<class-string>                $excluded the entities this application leaves
+     *                                                    out, findable as their package declared
+     *                                                    them or not (`excluded`)
+     * @param array<class-string, string>       $routes   the page a result of an entity leads to
+     *                                                    in this application, by class (`routes`)
      */
     public function __construct(
         private readonly EntityManagerInterface $entityManager,
         private readonly array $excluded = [],
+        private readonly array $routes = [],
     ) {
     }
 
@@ -110,7 +113,8 @@ class SearchableRegistry
             $entity = new SearchableEntity(
                 $metadata->getName(),
                 $searchable,
-                $this->loadFields($metadata, $reflection, $searchable)
+                $this->loadFields($metadata, $reflection, $searchable),
+                $this->routes[$metadata->getName()] ?? null,
             );
 
             $entities[$entity->getType()] = $entity;

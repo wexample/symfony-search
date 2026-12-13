@@ -389,7 +389,11 @@ wexample_symfony_search:
     # The entities a package declared findable that this application leaves
     # out: it has no page a result would lead to.
     excluded:
-        - Wexample\SymfonyOrganization\Entity\Organization
+        - App\Entity\Draft
+    # The page a result leads to, by class, for an entity its package declared
+    # findable without one; it receives the entity id as `id`.
+    routes:
+        Wexample\SymfonyOrganization\Entity\Organization: organization_show
 ```
 
 ## Hiding a page from the search

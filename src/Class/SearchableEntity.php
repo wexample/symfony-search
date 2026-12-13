@@ -29,7 +29,19 @@ final readonly class SearchableEntity
         public Searchable $searchable,
         /** @var array<AbstractSearchField> in the order the properties declare them */
         public array $fields,
+        /** The page a result leads to, given by the application (`routes`) over the attribute's. */
+        private ?string $route = null,
     ) {
+    }
+
+    /**
+     * The route a result links to, receiving the entity id as `id`: the one
+     * the application gives, else the attribute's; none, and a result carries
+     * no url.
+     */
+    public function getRoute(): ?string
+    {
+        return $this->route ?? $this->searchable->route;
     }
 
     /**

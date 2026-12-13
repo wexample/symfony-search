@@ -51,6 +51,13 @@ class Configuration implements ConfigurationInterface
             ->scalarPrototype()->end()
             ->defaultValue([])
             ->end()
+            // The page a result leads to, by class, for an entity its package
+            // declared findable without one: the application's own page for it.
+            ->arrayNode('routes')
+            ->useAttributeAsKey('class')
+            ->scalarPrototype()->end()
+            ->defaultValue([])
+            ->end()
             ->end();
 
         return $treeBuilder;
