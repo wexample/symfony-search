@@ -43,8 +43,14 @@ class SearchableRegistry
     #[WorkerSafe('Read once from the entities metadata, the same for every request.')]
     private ?array $entities = null;
 
+    /**
+     * @param list<class-string> $excluded the entities this application leaves
+     *                                     out, findable as their package declared
+     *                                     them or not (`excluded`)
+     */
     public function __construct(
         private readonly EntityManagerInterface $entityManager,
+        private readonly array $excluded = [],
     ) {
     }
 
@@ -92,7 +98,7 @@ class SearchableRegistry
             $reflection = $metadata->getReflectionClass();
             $attributes = $reflection->getAttributes(Searchable::class);
 
-            if ([] === $attributes) {
+            if ([] === $attributes || in_array($metadata->getName(), $this->excluded, true)) {
                 continue;
             }
 

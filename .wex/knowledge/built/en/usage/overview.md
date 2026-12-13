@@ -386,6 +386,10 @@ wexample_symfony_search:
     max_results_limit: 50
     # The longest text searched; longer answers nothing.
     max_terms_length: 255
+    # The entities a package declared findable that this application leaves
+    # out: it has no page a result would lead to.
+    excluded:
+        - Wexample\SymfonyOrganization\Entity\Organization
 ```
 
 ## Hiding a page from the search

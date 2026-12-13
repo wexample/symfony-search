@@ -35,6 +35,8 @@ class WexampleSymfonySearchExtension extends AbstractWexampleSymfonyExtension
 
     public const PARAMETER_MAX_TERMS_LENGTH = 'wexample_symfony_search.max_terms_length';
 
+    public const PARAMETER_EXCLUDED = 'wexample_symfony_search.excluded';
+
     public function load(
         array $configs,
         ContainerBuilder $container
@@ -81,6 +83,11 @@ class WexampleSymfonySearchExtension extends AbstractWexampleSymfonyExtension
         $container->setParameter(
             self::PARAMETER_MAX_TERMS_LENGTH,
             $config['max_terms_length']
+        );
+
+        $container->setParameter(
+            self::PARAMETER_EXCLUDED,
+            $config['excluded']
         );
     }
 }

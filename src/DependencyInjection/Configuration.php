@@ -44,6 +44,13 @@ class Configuration implements ConfigurationInterface
             ->min(1)
             ->defaultValue(self::MAX_TERMS_LENGTH_DEFAULT)
             ->end()
+            // The entities a package declared findable that this application
+            // leaves out of its searches, by class: it shows nothing of them —
+            // no page a result would lead to.
+            ->arrayNode('excluded')
+            ->scalarPrototype()->end()
+            ->defaultValue([])
+            ->end()
             ->end();
 
         return $treeBuilder;

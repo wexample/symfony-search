@@ -15,6 +15,10 @@ services:
     Wexample\SymfonySearch\Form\Type\:
         resource: '../../Form/Type'
 
+    Wexample\SymfonySearch\Service\SearchableRegistry:
+        arguments:
+            $excluded: '%wexample_symfony_search.excluded%'
+
     Wexample\SymfonySearch\Service\SearchService:
         arguments:
             $minimumRole: '%wexample_symfony_search.minimum_role%'
