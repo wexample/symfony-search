@@ -37,6 +37,9 @@ class SearchResultController extends AbstractApiController
     // `filter[scenario]=…`: what narrows the answer, by name (SearchQuery::$filters).
     final public const string QUERY_OPTION_FILTER = 'filter';
 
+    // `type=market` or `type=project,scenario`: the kinds answered (SearchQuery::$types).
+    final public const string QUERY_OPTION_TYPE = 'type';
+
     #[Route(path: 'list', name: self::ROUTE_LIST, methods: AbstractController::ROUTE_OPTIONS_METHOD_ONLY_GET, options: AbstractController::ROUTE_OPTIONS_ONLY_EXPOSE)]
     #[SearchQueryOption(default: '')]
     #[StringQueryOption(key: self::QUERY_OPTION_CONTEXT, default: SearchContext::DEFAULT->value)]
@@ -44,6 +47,7 @@ class SearchResultController extends AbstractApiController
     // client saying nothing gets, and it is not this controller's to decide.
     #[LengthQueryOption(default: SearchQuery::MAX_RESULTS_UNSET)]
     #[CustomQueryOption(key: self::QUERY_OPTION_FILTER, constraint: new Type('array'), default: [])]
+    #[StringQueryOption(key: self::QUERY_OPTION_TYPE, default: '')]
     public function list(
         Request $request,
         SearchService $searchService,
@@ -58,6 +62,7 @@ class SearchResultController extends AbstractApiController
                     (array) self::getQueryOptionValue($request, self::QUERY_OPTION_FILTER, []),
                     static fn ($value): bool => is_string($value)
                 ),
+                array_values(array_filter(array_map('trim', explode(',', (string) self::getQueryOptionValue($request, self::QUERY_OPTION_TYPE, ''))))),
             )
         );
 

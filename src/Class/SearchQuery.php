@@ -39,6 +39,13 @@ class SearchQuery
          * @var array<string, string>
          */
         public readonly array $filters = [],
+        /**
+         * The kinds of results answered, by their type — `market`, `route`;
+         * every kind when empty.
+         *
+         * @var array<string>
+         */
+        public readonly array $types = [],
     ) {
         // Trimmed once, here, rather than in each provider: a query is what the
         // user typed, and the spaces around it are never part of it.
@@ -139,7 +146,14 @@ class SearchQuery
             $this->terms,
             $this->context,
             $maxResults,
-            $this->filters
+            $this->filters,
+            $this->types
         );
+    }
+
+    /** Whether a result of that type is one the query asks for. */
+    public function acceptsType(string $type): bool
+    {
+        return [] === $this->types || in_array($type, $this->types, true);
     }
 }

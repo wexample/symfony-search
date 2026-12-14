@@ -67,7 +67,12 @@ class SearchService
                 continue;
             }
 
-            $providerResults = [...$provider->provide($query)];
+            // Only the kinds asked for (`type`), before the cut: a provider
+            // answering several kinds keeps its share for the one asked.
+            $providerResults = array_values(array_filter(
+                [...$provider->provide($query)],
+                static fn (SearchResult $result): bool => $query->acceptsType($result->getType())
+            ));
 
             self::sortByScore($providerResults);
 
