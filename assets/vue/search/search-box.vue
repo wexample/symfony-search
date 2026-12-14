@@ -79,6 +79,12 @@ export default {
       type: String,
       default: 'default'
     },
+    // The kinds of results answered, by key — `market`, `route`, a few
+    // separated by commas —; every kind when empty.
+    type: {
+      type: String,
+      default: ''
+    },
     // What narrows the answer besides the terms, by name — the record the
     // results belong to ({ scenario: id }) —, sent as `filter[name]`.
     filters: {
@@ -271,7 +277,8 @@ export default {
     getFetchParams() {
       const query = {
         search: this.terms.trim(),
-        context: this.context
+        context: this.context,
+        ...(this.type ? { type: this.type } : {})
       };
 
       for (const [name, value] of Object.entries(this.filters || {})) {
