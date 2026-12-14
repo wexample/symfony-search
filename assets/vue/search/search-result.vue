@@ -52,9 +52,16 @@ export default {
       return this.readString('icon') || null;
     },
 
-    // The raw type, until a component of that type says better.
+    // The words its provider gives its kind (`data.typeLabel`, in the
+    // reader's language), else the raw type, until a component of that type
+    // says better.
     typeLabel() {
-      return this.type;
+      const data = typeof this.result.getDataValue === 'function'
+        ? this.result.getDataValue('data')
+        : this.result.data;
+      const label = data && typeof data === 'object' ? data.typeLabel : null;
+
+      return typeof label === 'string' && label ? label : this.type;
     },
 
     cssClass() {

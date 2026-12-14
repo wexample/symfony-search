@@ -242,6 +242,8 @@ Dropped anywhere in a template:
 
 ### One row per kind of result
 
+The default row names a result's kind by what its provider says of it in the reader's language — `setData(['typeLabel' => …])` —, else by its raw type.
+
 The box resolves the row from the result's `type`: a component registered as
 `search-result-<type>` draws it, the default row draws everything else — pages included,
 which is why nothing has to be declared for them. An application that wants its invoices
