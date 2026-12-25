@@ -36,7 +36,9 @@ class EntitySearchProvider extends AbstractSearchProvider
     }
 
     /**
-     * The searchable entities this query is actually asking about.
+     * The searchable entities this query is actually asking about: of a kind
+     * it asks for, when it asks for some — a result has its entity's type,
+     * and one of another kind would be queried to be thrown away.
      *
      * @return array<SearchableEntity>
      */
@@ -47,6 +49,7 @@ class EntitySearchProvider extends AbstractSearchProvider
                 $this->registry->all(),
                 static fn (SearchableEntity $entity): bool => ! $entity->hasOwnProvider()
                     && $entity->isInContext($query->context)
+                    && $query->acceptsType($entity->getType())
             )
         );
     }
