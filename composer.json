@@ -3,7 +3,7 @@
   "description": "Cross-cutting search for Symfony: entities, pages, and anything else worth finding",
   "type": "library",
   "license": "MIT",
-  "version": "14.0.0",
+  "version": "14.0.1",
   "autoload": {
     "psr-4": {
       "Wexample\\SymfonySearch\\": "src/"
@@ -32,7 +32,7 @@
     "symfony/security-bundle": ">=6.2",
     "doctrine/orm": ">=2.14",
     "wexample/symfony-loader": ">=40.0.0",
-    "wexample/symfony-design-system": ">=64.0.0",
+    "wexample/symfony-design-system": ">=66.0.0",
     "wexample/symfony-content": ">=8.0.0",
     "wexample/symfony-forms": ">=26.0.0"
   },
