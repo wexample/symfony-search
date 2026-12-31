@@ -245,6 +245,7 @@ class EntitySearchInputType extends AbstractType
         $view->vars[self::OPTION_MAX_VALUES] = $options[self::OPTION_MAX_VALUES];
         $view->vars[self::OPTION_SEARCH] = $options[self::OPTION_SEARCH];
         $view->vars[self::OPTION_REMOVE_CONFIRM] = $options[self::OPTION_REMOVE_CONFIRM];
+        $view->vars['placeholder'] = $options['placeholder'];
 
         $selected = [
             self::OPTION_SELECTED_TITLE => $options[self::OPTION_SELECTED_TITLE],
